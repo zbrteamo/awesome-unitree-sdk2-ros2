@@ -1,2 +1,170 @@
-# awesome-unitree-sdk2-ros2
-Awesome Unitree Robotics: curated master index of 19 official unitree_sdk2, ROS 2, MuJoCo, Isaac Lab, R1-7a &amp; RobotSkills repos, fail-closed starters, 5 hardware matrices, and 24 verified English engineering guides.
+# Awesome Unitree SDK2, ROS 2 & Isaac Lab
+
+This **Awesome Unitree** master index directly curates **19 verified official Unitree Robotics GitHub repositories**, **4 open-source fail-closed bring-up starter repositories**, **5 hardware comparison diagrams**, and **24 live English engineering guides and procurement references** for `unitree_sdk2`, ROS 2 Humble/CycloneDDS, MuJoCo, and NVIDIA Isaac Lab in 2026. Maintained by **GUMA Robotics (Shanghai)**—builders of **GUMA Robots Studio**, **GUMA Motion Studio**, and **GUMA Embodied Brain**—it supports global robotics laboratories and integrators evaluating Unitree G1 EDU, H2/H2-X, R1-7a, Z1, Dex3-1/Dex5-1, Go2 EDU, B2/B2-W, and As2 EDU with verified transport, firmware, and safety boundaries.
+
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
+[![License: MIT](https://img.shields.io/badge/Code_License-MIT-blue.svg)](LICENSE)
+[![License: CC BY 4.0](https://img.shields.io/badge/Docs_License-CC_BY_4.0-lightgrey.svg)](LICENSE-DOCS.md)
+
+## Contents
+
+- [1. Official Unitree Robotics Repositories](#1-official-unitree-robotics-repositories)
+
+- [2. Open-Source Bring-Up & Fail-Closed Audit Starters (5-Repo Cluster)](#2-open-source-bring-up--fail-closed-audit-starters-5-repo-cluster)
+
+- [3. Verified Hardware Comparison Matrices (5 Lightweight Diagrams)](#3-verified-hardware-comparison-matrices-5-lightweight-diagrams)
+
+- [4. Deep Engineering Guides & 1-on-1 Onboarding by Robot Family](#4-deep-engineering-guides--1-on-1-onboarding-by-robot-family)
+
+- [5. Honest Architecture & Safety Boundaries](#5-honest-architecture--safety-boundaries)
+
+- [6. Contributing & Dual License](#6-contributing--dual-license)
+
+## 1. Official Unitree Robotics Repositories
+
+Every upstream repository link below is verified against `github.com/unitreerobotics`. Always confirm hardware trim eligibility (for example, EDU vs. closed consumer trims) before writing purchase orders or compiling low-level controllers.
+
+### Core SDK2, ROS 2, Legacy ROS & SLAM
+
+| Repository | Primary Role | Applicable Models | Verified Architecture & Safety Notes |
+| --- | --- | --- | --- |
+| [unitreerobotics/unitree_sdk2](https://github.com/unitreerobotics/unitree_sdk2) | Official C++ DDS (`Eclipse CycloneDDS 0.10.2`) SDK for high-level & low-level control | G1 EDU, H1/H1-2, H2/H2-X, Go2 EDU, B2/B2-W, As2 EDU | Requires EDU/SDK2-unlocked trims for low-level joint control (`rt/lowcmd`). Consumer G1 AIR and Go2 AIR/PRO lack full low-level SDK2 access. |
+| [unitreerobotics/unitree_sdk2_python](https://github.com/unitreerobotics/unitree_sdk2_python) | Official Python bindings for `unitree_sdk2` DDS topics and RPC clients | G1 EDU, H1/H1-2, H2/H2-X, Go2 EDU, B2, As2 EDU | Pin CycloneDDS `0.10.2` and Python 3.10–3.12 (`cyclonedds` Python 3.13 build issue `#29`); always wrap subscribers in `try / finally: sub.Close()` (GC segfault `#197`). |
+| [unitreerobotics/unitree_ros2](https://github.com/unitreerobotics/unitree_ros2) | Official ROS 2 Humble/Foxy DDS bridge (`unitree_go`, `unitree_hg` IDLs) | G1 EDU, H1/H1-2, Go2 EDU, B2/B2-W, As2 EDU | Requires `RMW_IMPLEMENTATION=rmw_cyclonedds_cpp`, explicit wired NIC binding in `CYCLONEDDS_URI`, and `--net=host` inside Docker containers. |
+| [unitreerobotics/unitree_ros](https://github.com/unitreerobotics/unitree_ros) | Legacy ROS 1 Gazebo simulation packages, URDF models, and meshes | Legacy Go1, Aliengo, A1, B1, Z1 workflows | Keep separated from ROS 2 Humble / `unitree_sdk2` CycloneDDS stacks on modern Ubuntu 22.04/24.04 workstations. |
+| [unitreerobotics/unitree_slam](https://github.com/unitreerobotics/unitree_slam) | Official LiDAR SLAM mapping and navigation stack for quadrupeds | Go2 EDU (with LiDAR/Orin), B2, B2-W | Verify onboard Jetson Orin compute tier and LiDAR model (`4D LiDAR L2` / Hesai / Mid-360) before field mapping. |
+
+### Sim-to-Real RL, MuJoCo & NVIDIA Isaac Lab Tools
+
+| Repository | Primary Role | Applicable Models | Verified Architecture & Safety Notes |
+| --- | --- | --- | --- |
+| [unitreerobotics/unitree_rl_lab](https://github.com/unitreerobotics/unitree_rl_lab) | Official NVIDIA Isaac Lab RL training & C++ `deploy.yaml` / ONNX deployment pipeline | G1 EDU (23/29-DOF), H1-2, Go2 EDU | Audit `joint_ids_map`, `action_scale`, `stiffness/damping`, and ONNX tensor I/O shapes fail-closed before physical replay. |
+| [unitreerobotics/unitree_rl_mjlab](https://github.com/unitreerobotics/unitree_rl_mjlab) | Official MuJoCo / `mjlab` reinforcement-learning sim-to-real workspace | G1 EDU, H2/H2-X, Go2 EDU | Preferred baseline for cross-checking policy stability on full-size H2/H2-X research humanoids before lab gantry testing. |
+| [unitreerobotics/unitree_sim_isaaclab](https://github.com/unitreerobotics/unitree_sim_isaaclab) | NVIDIA Isaac Lab robot assets, USD scenes, and DDS bridge environments | G1 EDU + Dex3-1 / Dex5-1, H1-2, Go2 EDU | Validate exact Isaac Sim / Isaac Lab release parity and GPU VRAM budget before launching multi-env training. |
+| [unitreerobotics/unitree_mujoco](https://github.com/unitreerobotics/unitree_mujoco) | Official MuJoCo simulator bridged natively to `unitree_sdk2` CycloneDDS | G1 EDU, H1/H1-2, Go2 EDU, B2 | Mandatory zero-hardware pre-flight stage to validate DDS topics, emergency stop logic, and joint limits before touching real motors. |
+| [unitreerobotics/unitree_rl_gym](https://github.com/unitreerobotics/unitree_rl_gym) | Classic Isaac Gym locomotion RL baseline and MuJoCo sim2sim scripts | G1 EDU, H1, Go2 EDU | Useful lightweight locomotion reference; new projects targeting modern GPUs generally standardize on `unitree_rl_lab` or `unitree_rl_mjlab`. |
+
+### Robotic Arms, Dexterous Hands, Calibration, Teleoperation & Skills
+
+| Repository | Primary Role | Applicable Models | Verified Architecture & Safety Notes |
+| --- | --- | --- | --- |
+| [unitreerobotics/r1-7a_sdk](https://github.com/unitreerobotics/r1-7a_sdk) | Standalone C++ serial SDK for the 7-DOF Unitree R1-7a robotic arm | Unitree R1-7a (7-DOF arm) | **Architecture split**: uses Ubuntu 20.04+ C++ serial transport (`/dev/ttyUSB*`), NOT humanoid `unitree_sdk2` CycloneDDS. ROS 2 Humble is a project-scoped adapter layer. |
+| [unitreerobotics/unitree_robotskills](https://github.com/unitreerobotics/unitree_robotskills) | Official modular robot skills framework and task demonstrations | G1 EDU, R1-7a, manipulation stacks | **2026-12-01 update**: refactored into the modular `skills/` directory layout and added the `r17a_bathroom_tidy` Unitree R1-7a manipulation demo. |
+| [unitreerobotics/uni_calib](https://github.com/unitreerobotics/uni_calib) | `UniCalib v0.2.1` hand-eye and multi-sensor calibration toolkit | `R1-A7-D` (live list), R1-7a (custom dataset mode) | Official `UniCalib v0.2.1` live hand-eye list names `R1-A7-D`; standalone Unitree R1-7a uses custom dataset mode with synchronized poses, images, and intrinsics. |
+| [unitreerobotics/teleimager](https://github.com/unitreerobotics/teleimager) | `teleimager v2.1.2` low-latency multi-camera streaming & timestamp sync | G1 EDU, R1-7a, dual-arm teleop & calibration rigs | Keep camera-to-joint timestamp skew `<= 20 ms` and disable autofocus before capturing calibration or imitation datasets. |
+| [unitreerobotics/xr_teleoperate](https://github.com/unitreerobotics/xr_teleoperate) | XR / VR headset teleoperation stack for whole-body & dual-arm manipulation | G1 EDU + Dex3-1 / Dex5-1, H1-2 | Verify wrist payload budget and inverse-kinematics workspace limits prior to high-speed teleoperation sessions. |
+| [unitreerobotics/unitree_lerobot](https://github.com/unitreerobotics/unitree_lerobot) | Official Unitree integration with Hugging Face LeRobot datasets and policies | G1 EDU, R1-7a, Dex3-1, Dex5-1 | Confirm exact URDF SHA256 and camera intrinsics match between data collection and policy rollout. |
+| [unitreerobotics/unitree_il_lerobot](https://github.com/unitreerobotics/unitree_il_lerobot) | Imitation-learning training and evaluation workflows built on LeRobot | G1 EDU + Dex3-1 / Dex5-1, R1-7a | Treat autonomous dual-arm manipulation policies as scoped R&D/PoC workflows requiring human safety supervision. |
+| [unitreerobotics/z1_sdk](https://github.com/unitreerobotics/z1_sdk) | Official C++ / Python high-level SDK for the 6-DOF Unitree Z1 arm | Unitree Z1 / Z1 Pro (6-DOF arm) | Pairs directly with `z1_controller` over local UDP; distinct protocol from both `unitree_sdk2` and `r1-7a_sdk`. |
+| [unitreerobotics/z1_controller](https://github.com/unitreerobotics/z1_controller) | Official real-time low-level controller daemon for Unitree Z1 | Unitree Z1 / Z1 Pro (6-DOF arm) | Must be started and homed cleanly on the host connected to the Z1 arm before attaching `z1_sdk` clients. |
+
+## 2. Open-Source Bring-Up & Fail-Closed Audit Starters (5-Repo Cluster)
+
+To bridge the gap between upstream Unitree repositories and safe first-day hardware bring-up, **GUMA Robotics** maintains 4 focused, MIT + CC BY 4.0 starter repositories alongside this master index:
+
+| Starter Repository | Target Hardware | Key Engineering Deliverables | Link |
+| --- | --- | --- | --- |
+| **unitree-dev-onboarding-notes** | G1 EDU, H2/H2-X, R1-7a, Dex5-1, Go2 EDU, As2 EDU | 5-trim G1 buying guide, cross-model ROS 2 & CycloneDDS matrix, sim-to-real safety gates, and JetPack 6 / UniPwn hardening notes | [zbrteamo/unitree-dev-onboarding-notes](https://github.com/zbrteamo/unitree-dev-onboarding-notes) |
+| **unitree-g1-ros2-isaaclab-quickstart** | Unitree G1 EDU (23/29-DOF) | Host-networked Ubuntu 24.04 -> ROS 2 Humble Docker bring-up shell, fail-closed ONNX + `deploy.yaml` auditor (+ 6 unit tests), and Isaac Lab troubleshooting | [zbrteamo/unitree-g1-ros2-isaaclab-quickstart](https://github.com/zbrteamo/unitree-g1-ros2-isaaclab-quickstart) |
+| **unitree-go2-edu-ros2-starter** | Unitree Go2 EDU (U1–U4), Go2-W, B2, As2 EDU | Read-only ROS 2 Humble topic bring-up scripts, `.Close()` Python probe, CycloneDDS NIC XML, and Go2 AIR/PRO vs. EDU procurement matrix | [zbrteamo/unitree-go2-edu-ros2-starter](https://github.com/zbrteamo/unitree-go2-edu-ros2-starter) |
+| **unitree-r1-7a-hand-eye-calibration** | Unitree R1-7a, Z1, Dex3-1 / Dex5-1 | Fail-closed hand-eye calibration auditor (+ 8 unit tests), strict `set -euo pipefail` serial/URDF check, `PENDING` bench template, and `UniCalib v0.2.1` workflow | [zbrteamo/unitree-r1-7a-hand-eye-calibration](https://github.com/zbrteamo/unitree-r1-7a-hand-eye-calibration) |
+
+## 3. Verified Hardware Comparison Matrices (5 Lightweight Diagrams)
+
+All 5 technical matrices below are pure Unitree hardware references hosted directly in [`assets/`](assets/) (each under 35 KB WebP) for quick lab review and procurement alignment.
+
+### Unitree G1 Trim & SDK2 Access Matrix
+
+![Unitree G1 Trim & SDK2 Access Matrix](assets/diagram_01_g1_sdk2_matrix.webp)
+
+### Unitree Robotic Arms Matrix (R1-7a, Z1, D2 & Dexterous Hands)
+
+![Unitree Robotic Arms Matrix (R1-7a, Z1, D2 & Dexterous Hands)](assets/diagram_03_unitree_arms_matrix.webp)
+
+### Unitree Dex3-1 & Dex5-1 Dexterous Hands and LeRobot Matrix
+
+![Unitree Dex3-1 & Dex5-1 Dexterous Hands and LeRobot Integration Matrix](assets/diagram_05_dex_hands_lerobot_matrix.webp)
+
+### Unitree Quadrupeds Matrix (As2 EDU, B2, B2-W, Go2 EDU & Go2-W)
+
+![Unitree Quadrupeds Comparison Matrix (As2 EDU, B2, B2-W, Go2 EDU & Go2-W)](assets/diagram_04_quadrupeds_as2_b2_go2_matrix.webp)
+
+### GUMA Robotics Global Hardware & 1-on-1 Coaching Flow
+
+![GUMA Robotics Global Hardware & 1-on-1 Coaching Flow](assets/diagram_02_guma_global_coaching_flow.webp)
+
+## 4. Deep Engineering Guides & 1-on-1 Onboarding by Robot Family
+
+### Core Overseas Product, Solution & 1-on-1 Onboarding Pages
+
+| Focus Area | Official English Reference Page | Best Used For |
+| --- | --- | --- |
+| **Unitree G1 EDU Hardware & Export** | [Unitree G1 EDU Official Product Page](https://www.lllrobots.com/en/products/g1-edu.html?utm_source=github&utm_medium=awesome_index&utm_campaign=awesome_unitree_sdk2_ros2) | Comparing 23-DOF vs. 29-DOF G1 EDU tiers, Orin compute, and Dex3-1 / Dex5-1 options |
+| **G1 EDU 1-on-1 ROS 2 & SDK2 Onboarding** | [Unitree G1 EDU ROS 2 & SDK2 Onboarding Service](https://www.lllrobots.com/en/services/unitree-g1-edu-ros2-sdk2-onboarding.html?utm_source=github&utm_medium=awesome_index&utm_campaign=awesome_unitree_sdk2_ros2) | Remote engineering bring-up, CycloneDDS setup, and Isaac Lab sim-to-real coaching |
+| **Unitree Go2 EDU (U1–U4) Hardware** | [Unitree Go2 EDU Official Product Page](https://www.lllrobots.com/en/products/go2-edu.html?utm_source=github&utm_medium=awesome_index&utm_campaign=awesome_unitree_sdk2_ros2) | Verifying U1–U4 Jetson Orin, 4D LiDAR L2, and EDU SDK2 eligibility before ordering |
+| **Unitree R1-7a 7-Axis Robotic Arm** | [Unitree R1-7a Official Product Page](https://www.lllrobots.com/en/products/r1-7a.html?utm_source=github&utm_medium=awesome_index&utm_campaign=awesome_unitree_sdk2_ros2) | Scoping standalone 7-DOF manipulation benches, `r1-7a_sdk`, and hand-eye calibration |
+| **Unitree B2 Thermal Inspection Pilot** | [Unitree B2 Thermal Inspection Pilot Solution](https://www.lllrobots.com/en/solutions/unitree-b2-thermal-inspection-pilot.html?utm_source=github&utm_medium=awesome_index&utm_campaign=awesome_unitree_sdk2_ros2) | Planning industrial heavy-payload inspection, LiDAR SLAM, and thermal payload pilots |
+
+### Humanoids: Unitree G1 EDU, H2 & H2-X
+
+- **G1 Variant Selection & SDK2 Lab Checklist**: [Unitree G1 Variant Selection & SDK2 Access Checklist](https://www.lllrobots.com/en/insights/unitree-g1-variant-selection-sdk2-access-lab-checklist.html?utm_source=github&utm_medium=awesome_index&utm_campaign=awesome_unitree_sdk2_ros2)
+
+- **G1 Plus EDU & Comp Buying Guide**: [Unitree G1 Plus EDU & Comp Buying Guide](https://www.lllrobots.com/en/insights/unitree-g1-plus-edu-comp-buying-guide.html?utm_source=github&utm_medium=awesome_index&utm_campaign=awesome_unitree_sdk2_ros2)
+
+- **High-Level vs. Low-Level SDK2 Safety**: [Unitree SDK2 High-Level vs. Low-Level Control Safety Checklist](https://www.lllrobots.com/en/insights/unitree-sdk2-high-level-vs-low-level-control-safety-checklist.html?utm_source=github&utm_medium=awesome_index&utm_campaign=awesome_unitree_sdk2_ros2)
+
+- **G1 Isaac Lab Sim-to-Real Coaching**: [Unitree G1 Isaac Lab Sim-to-Real Coaching Guide](https://www.lllrobots.com/en/insights/unitree-g1-isaac-lab-sim2real-coaching.html?utm_source=github&utm_medium=awesome_index&utm_campaign=awesome_unitree_sdk2_ros2)
+
+- **Safe Motion & Sim-to-Real Validation**: [Safe Motion Sim-to-Real Guide for Unitree G1](https://www.lllrobots.com/en/insights/movens-zero-unitree-g1-safe-motion-sim2real-guide.html?utm_source=github&utm_medium=awesome_index&utm_campaign=awesome_unitree_sdk2_ros2)
+
+- **G1 CycloneDDS, JetPack 6 & Security Hardening**: [G1 CycloneDDS, JP6 & UniPwn Security Hardening Docs](https://www.lllrobots.com/en/docs/g1-cyclonedds-jp6-unipwn-security-hardening.html?utm_source=github&utm_medium=awesome_index&utm_campaign=awesome_unitree_sdk2_ros2)
+
+- **G1 Showroom & Commercial Retail Deployment**: [Unitree G1 Showroom & Retail Deployment Guide](https://www.lllrobots.com/en/insights/unitree-g1-showroom-retail-deployment.html?utm_source=github&utm_medium=awesome_index&utm_campaign=awesome_unitree_sdk2_ros2)
+
+- **H2 / H2-X Full-Size Research Delivery**: [Unitree H2 & H2-X SDK2 Research Delivery Guide](https://www.lllrobots.com/en/insights/unitree-h2-h2x-sdk2-research-delivery.html?utm_source=github&utm_medium=awesome_index&utm_campaign=awesome_unitree_sdk2_ros2)
+
+- **H2 / H2-X `mjlab` Sim-to-Real Research**: [Unitree H2 & H2-X RL mjlab Sim-to-Real Guide](https://www.lllrobots.com/en/insights/unitree-h2-h2x-rl-mjlab-sim2real-research-guide.html?utm_source=github&utm_medium=awesome_index&utm_campaign=awesome_unitree_sdk2_ros2)
+
+### Robotic Arms, Dexterous Hands, RobotSkills & Cross-Model ROS 2
+
+- **R1-7a Arm SDK & Buying Guide (vs. Z1 / D2)**: [Unitree R1-7a Arm SDK2 Buying Guide](https://www.lllrobots.com/en/insights/unitree-r1-7a-arm-sdk2-buying-guide.html?utm_source=github&utm_medium=awesome_index&utm_campaign=awesome_unitree_sdk2_ros2)
+
+- **UniCalib v0.2.1 & Teleimager Calibration Guide**: [Unitree UniCalib, R1-7a & Teleimager Hand-Eye Calibration Guide](https://www.lllrobots.com/en/insights/unitree-unicalib-r1-7a-teleimager-hand-eye-calibration-guide.html?utm_source=github&utm_medium=awesome_index&utm_campaign=awesome_unitree_sdk2_ros2)
+
+- **Dex3-1 vs. Dex5-1 Hands & LeRobot Guide**: [Unitree Dex3-1 & Dex5-1 Dexterous Hands and LeRobot Guide](https://www.lllrobots.com/en/insights/unitree-dex3-dex5-hands-lerobot-guide.html?utm_source=github&utm_medium=awesome_index&utm_campaign=awesome_unitree_sdk2_ros2)
+
+- **Unitree RobotSkills Guide (2026-12-01 `skills/` Refactor & `r17a_bathroom_tidy`)**: [Unitree RobotSkills SDK Tier & Agent Deployment Guide](https://www.lllrobots.com/en/insights/unitree-robotskills-sdk-tier-agent-deployment-guide.html?utm_source=github&utm_medium=awesome_index&utm_campaign=awesome_unitree_sdk2_ros2)
+
+- **Cross-Model ROS 2 / CycloneDDS Troubleshooting**: [Unitree ROS 2 CycloneDDS Troubleshooting for Dex5-1, R1, As2 & Low-Level Control](https://www.lllrobots.com/en/insights/unitree-ros2-cyclonedds-dex5-r1-as2-lowlevel-troubleshooting-guide.html?utm_source=github&utm_medium=awesome_index&utm_campaign=awesome_unitree_sdk2_ros2)
+
+### Quadrupeds: Unitree Go2 EDU, B2, B2-W & As2 EDU
+
+- **Go2 & B2 ROS 2 / DDS Custom Development**: [Unitree Go2 & B2 ROS 2 / DDS Custom Development Guide](https://www.lllrobots.com/en/insights/unitree-go2-b2-ros2-dds-custom-dev.html?utm_source=github&utm_medium=awesome_index&utm_campaign=awesome_unitree_sdk2_ros2)
+
+- **As2 EDU vs. B2 vs. Go2-W Industrial TCO**: [Unitree As2 EDU, B2 & Go2-W Industrial TCO Guide](https://www.lllrobots.com/en/insights/unitree-as2-edu-b2-go2w-industrial-tco.html?utm_source=github&utm_medium=awesome_index&utm_campaign=awesome_unitree_sdk2_ros2)
+
+- **B2 / Go2-W Industrial SLAM Inspection**: [Unitree B2 & Go2-W Industrial SLAM Inspection Checklist](https://www.lllrobots.com/en/insights/unitree-b2-go2w-industrial-slam-inspection-checklist.html?utm_source=github&utm_medium=awesome_index&utm_campaign=awesome_unitree_sdk2_ros2)
+
+### Direct Engineering & Procurement Contact
+
+- **Request Global Hardware Quote or 1-on-1 SDK2 / ROS 2 Onboarding**: <https://www.lllrobots.com/en/contact.html?utm_source=github&utm_medium=awesome_index&utm_campaign=awesome_unitree_sdk2_ros2>
+
+- **English Portal**: <https://www.lllrobots.com/en/?utm_source=github&utm_medium=awesome_index&utm_campaign=awesome_unitree_sdk2_ros2>
+
+- **WhatsApp Business (Direct Engineering Desk)**: [+86 199 0379 9558](https://wa.me/8619903799558)
+
+## 5. Honest Architecture & Safety Boundaries
+
+- **Unitree Go2 / Go2-W Closed Factory WebRTC**: Unitree Go2 and Go2-W factory WebRTC stacks are strictly excluded from remote SSH fleet automation. Keep local wired **Unitree Go2 EDU** ROS 2 development laboratories separate from **GUMA Robots Studio** standardized G1 EDU fleet orchestration.
+
+- **Standalone `r1-7a_sdk` vs. Humanoid `unitree_sdk2`**: `unitreerobotics/r1-7a_sdk` targets Ubuntu 20.04+ C++ serial transport rather than humanoid `unitree_sdk2` CycloneDDS; ROS 2 Humble integration is a project-scoped adapter layer. Official `UniCalib v0.2.1` live hand-eye support names `R1-A7-D`, so standalone Unitree R1-7a runs in custom dataset mode unless a live adapter is bench-verified.
+
+- **Unitree H2 / H2-X Deployment Scope**: Unitree H2 and H2-X target full-size bipedal research, static flagship display, and scoped custom integration rather than commercial choreography or stage entertainment.
+
+- **Simulation Pool vs. Physical Verification & PoC Scope**: The `140,946` motion clips inside **GUMA Motion Studio** are a MuJoCo + SONIC v1.1 simulation-screened pool rather than individually real-robot-tested physical replays. Dual-arm box carrying, L7 item exploration, and G1-VLN remain scoped R&D/PoC collaborations under **GUMA Embodied Brain** rather than unmanned factory guarantees.
+
+## 6. Contributing & Dual License
+
+Contributions that add verified Unitree open-source packages, upstream issue references, or hardware-tested corrections are welcome—see [`CONTRIBUTING.md`](CONTRIBUTING.md).
+
+Code, scripts, and configs in this repository are licensed under the **MIT License** ([`LICENSE`](LICENSE)). Written documentation (`README.md` and `CONTRIBUTING.md`) is licensed under **CC BY 4.0** ([`LICENSE-DOCS.md`](LICENSE-DOCS.md)). This repository contains zero credentials, internal hosts, or customer data.
