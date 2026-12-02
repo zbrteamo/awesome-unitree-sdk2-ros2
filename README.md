@@ -1,6 +1,6 @@
 # Awesome Unitree SDK2, ROS 2 & Isaac Lab
 
-This **Awesome Unitree** master index directly curates **19 verified official Unitree Robotics GitHub repositories**, **6 open-source fail-closed bring-up starter repositories**, **5 hardware comparison diagrams**, and **30 live English engineering guides, software demos, and procurement references** for `unitree_sdk2`, ROS 2 Humble/CycloneDDS, MuJoCo, and NVIDIA Isaac Lab in 2026. Maintained by **GUMA Robotics (Shanghai)**—builders of **GUMA Robots Studio**, **GUMA Motion Studio**, and **GUMA Embodied Brain**—it supports global robotics laboratories and integrators evaluating Unitree G1 EDU, H2/H2-X, R1-7a, Z1, Dex3-1/Dex5-1, Go2 EDU, B2/B2-W, and As2 EDU with verified transport, firmware, and safety boundaries.
+This **Awesome Unitree** master index directly curates **19 verified official Unitree Robotics GitHub repositories**, **7 open-source fail-closed bring-up starter repositories**, **5 hardware comparison diagrams**, and **31 live English engineering guides, software demos, and procurement references** for `unitree_sdk2`, ROS 2 Humble/CycloneDDS, MuJoCo, and NVIDIA Isaac Lab in 2026. Maintained by **GUMA Robotics (Shanghai)**—builders of **GUMA Robots Studio**, **GUMA Motion Studio**, and **GUMA Embodied Brain**—it supports global robotics laboratories and integrators evaluating Unitree G1 EDU, H2/H2-X, R1-7a, Z1, Dex3-1/Dex5-1, Go2 EDU, B2/B2-W, and As2 EDU with verified transport, firmware, and safety boundaries.
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![License: MIT](https://img.shields.io/badge/Code_License-MIT-blue.svg)](LICENSE)
@@ -10,7 +10,7 @@ This **Awesome Unitree** master index directly curates **19 verified official Un
 
 - [1. Official Unitree Robotics Repositories](#1-official-unitree-robotics-repositories)
 
-- [2. Open-Source Bring-Up & Fail-Closed Audit Starters (7-Repo Cluster)](#2-open-source-bring-up--fail-closed-audit-starters-7-repo-cluster)
+- [2. Open-Source Bring-Up & Fail-Closed Audit Starters (8-Repo Cluster)](#2-open-source-bring-up--fail-closed-audit-starters-8-repo-cluster)
 
 - [3. Verified Hardware Comparison Matrices (5 Lightweight Diagrams)](#3-verified-hardware-comparison-matrices-5-lightweight-diagrams)
 
@@ -58,9 +58,9 @@ Every upstream repository link below is verified against `github.com/unitreerobo
 | [unitreerobotics/z1_sdk](https://github.com/unitreerobotics/z1_sdk) | Official C++ / Python high-level SDK for the 6-DOF Unitree Z1 arm | Unitree Z1 / Z1 Pro (6-DOF arm) | Pairs directly with `z1_controller` over local UDP; distinct protocol from both `unitree_sdk2` and `r1-7a_sdk`. |
 | [unitreerobotics/z1_controller](https://github.com/unitreerobotics/z1_controller) | Official real-time low-level controller daemon for Unitree Z1 | Unitree Z1 / Z1 Pro (6-DOF arm) | Must be started and homed cleanly on the host connected to the Z1 arm before attaching `z1_sdk` clients. |
 
-## 2. Open-Source Bring-Up & Fail-Closed Audit Starters (7-Repo Cluster)
+## 2. Open-Source Bring-Up & Fail-Closed Audit Starters (8-Repo Cluster)
 
-To bridge the gap between upstream Unitree repositories and safe first-day hardware bring-up, **GUMA Robotics** maintains 6 focused, MIT + CC BY 4.0 starter repositories alongside this master index:
+To bridge the gap between upstream Unitree repositories and safe first-day hardware bring-up, **GUMA Robotics** maintains 7 focused, MIT + CC BY 4.0 starter repositories alongside this master index:
 
 | Starter Repository | Target Hardware | Key Engineering Deliverables | Link |
 | --- | --- | --- | --- |
@@ -70,6 +70,7 @@ To bridge the gap between upstream Unitree repositories and safe first-day hardw
 | **unitree-r1-7a-hand-eye-calibration** | Unitree R1-7a, Z1, Dex3-1 / Dex5-1 | Fail-closed hand-eye calibration auditor (+ 8 unit tests), strict `set -euo pipefail` serial/URDF check, `PENDING` bench template, and `UniCalib v0.2.1` workflow | [zbrteamo/unitree-r1-7a-hand-eye-calibration](https://github.com/zbrteamo/unitree-r1-7a-hand-eye-calibration) |
 | **unitree-isaaclab3-sim2real-migrator** | Unitree G1 EDU, R1, H2/H2-X, As2 EDU | Zero-dep `.npz` `xyzw` quaternion auditor, `libonnxruntime.so` (PR `#155`) & Eigen UB (PR `#152`) clone scanner (+ 9 unit tests), and `PENDING` Isaac Lab 3.0 checklist | [zbrteamo/unitree-isaaclab3-sim2real-migrator](https://github.com/zbrteamo/unitree-isaaclab3-sim2real-migrator) |
 | **unitree-sdk2-dds-doctor** | Unitree G1 EDU, Go2 EDU, B2, As2 EDU | Read-only `sport_lease`/FSM 802 doctor, `500ms` CycloneDDS XML generator (`#190`), `SafeChannelGuard` `.Close()` wrapper (`#197`), and Ubuntu 24.04 ROS 2 Jazzy validator (+ 10 unit tests) | [zbrteamo/unitree-sdk2-dds-doctor](https://github.com/zbrteamo/unitree-sdk2-dds-doctor) |
+| **unitree-xr-teleop-dataset-auditor** | Unitree G1 EDU, R1, H2 (Complete Humanoids) | Read-only offline `xr_teleoperate`/`televuer` episode JSON auditor checking `--motion` lower-body/R3 fields (`#342`), hand snapshots (`#18/#19`), timestamps (`#339`), and camera skew (+ 10 unit tests) | [zbrteamo/unitree-xr-teleop-dataset-auditor](https://github.com/zbrteamo/unitree-xr-teleop-dataset-auditor) |
 
 ## 3. Verified Hardware Comparison Matrices (5 Lightweight Diagrams)
 
@@ -152,6 +153,8 @@ All 5 technical matrices below are pure Unitree hardware references hosted direc
 - **Go2 & B2 ROS 2 / DDS Custom Development**: [Unitree Go2 & B2 ROS 2 / DDS Custom Development Guide](https://www.lllrobots.com/en/insights/unitree-go2-b2-ros2-dds-custom-dev.html?utm_source=github&utm_medium=awesome_index&utm_campaign=awesome_unitree_sdk2_ros2)
 
 - **As2 EDU vs. B2 vs. Go2-W Industrial TCO**: [Unitree As2 EDU, B2 & Go2-W Industrial TCO Guide](https://www.lllrobots.com/en/insights/unitree-as2-edu-b2-go2w-industrial-tco.html?utm_source=github&utm_medium=awesome_index&utm_campaign=awesome_unitree_sdk2_ros2)
+
+- **Buy Unitree As2 Overseas (Wave-6 Selection, Export & SDK2 Guide)**: [Buy Unitree As2 Overseas — AIR/PRO/X/EDU Selection, Export & SDK2 Guide](https://www.lllrobots.com/en/insights/buy-unitree-as2-overseas-selection-export-sdk2-guide.html?utm_source=github&utm_medium=awesome_index&utm_campaign=awesome_unitree_sdk2_ros2)
 
 - **B2 / Go2-W Industrial SLAM Inspection**: [Unitree B2 & Go2-W Industrial SLAM Inspection Checklist](https://www.lllrobots.com/en/insights/unitree-b2-go2w-industrial-slam-inspection-checklist.html?utm_source=github&utm_medium=awesome_index&utm_campaign=awesome_unitree_sdk2_ros2)
 
