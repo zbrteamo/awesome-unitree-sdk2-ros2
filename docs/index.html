@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Awesome Unitree SDK2, ROS 2 &amp; Isaac Lab 3.0 Index | GUMA Robotics</title>
+  <meta name="description" content="Verified 2026 master index for Unitree G1, G1+, G1 EDU, R1, H2, As2, A2, B2, and Go2 robots: official unitree_sdk2, ROS 2 Humble/Jazzy, Isaac Lab 3.0 tools, 7 v1.0.0 starter repos, GUMA Robots Studio 3D sandbox, and GUMA Motion Studio." />
+  <link rel="canonical" href="https://zbrteamo.github.io/awesome-unitree-sdk2-ros2/" />
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="Awesome Unitree SDK2, ROS 2 &amp; Isaac Lab 3.0 Master Index" />
+  <meta property="og:description" content="Official Unitree Robotics compatibility matrix, 7 open-source v1.0.0 bring-up toolkits, GUMA Robots Studio zero-login 3D sandbox, and GUMA Motion Studio 7-mode console." />
+  <meta property="og:url" content="https://zbrteamo.github.io/awesome-unitree-sdk2-ros2/" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "TechArticle",
+        "headline": "Awesome Unitree SDK2, ROS 2 & Isaac Lab 3.0 Master Index",
+        "description": "Verified technical compatibility matrix and 7-repository open-source bring-up index for Unitree G1, G1+, G1 EDU, R1, H2, As2, A2, B2, and Go2 robots.",
+        "datePublished": "2026-12-02",
+        "dateModified": "2026-12-02",
+        "inLanguage": "en",
+        "url": "https://zbrteamo.github.io/awesome-unitree-sdk2-ros2/",
+        "author": {
+          "@type": "Organization",
+          "name": "GUMA Robotics (Shanghai)",
+          "url": "https://www.lllrobots.com/en/"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "GUMA Robotics (Shanghai)",
+          "url": "https://www.lllrobots.com/en/"
+        },
+        "about": [
+          "Unitree Robotics",
+          "unitree_sdk2",
+          "ROS 2 Humble",
+          "ROS 2 Jazzy",
+          "Eclipse CycloneDDS",
+          "NVIDIA Isaac Lab 3.0"
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "GitHub Master Repository",
+            "item": "https://github.com/zbrteamo/awesome-unitree-sdk2-ros2"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Awesome Unitree SDK2 & ROS 2 Index",
+            "item": "https://zbrteamo.github.io/awesome-unitree-sdk2-ros2/"
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+  <style>
+    :root {
+      --bg: #0b1120;
+      --surface: #111827;
+      --card: #162033;
+      --border: #263449;
+      --text: #e5edf7;
+      --muted: #9fb0c8;
+      --accent: #38bdf8;
+      --accent-strong: #0ea5e9;
+      --ok: #34d399;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .wrap { max-width: 1080px; margin: 0 auto; padding: 24px 18px 56px; }
+    header {
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 24px;
+      margin-bottom: 28px;
+    }
+    .eyebrow {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--ok);
+      background: rgba(52, 211, 153, 0.12);
+      border: 1px solid rgba(52, 211, 153, 0.35);
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+    h1 { font-size: clamp(1.65rem, 3.2vw, 2.35rem); line-height: 1.2; margin: 0 0 12px; }
+    h2 { font-size: 1.3rem; margin: 34px 0 14px; border-left: 3px solid var(--accent); padding-left: 10px; }
+    p.lead { color: var(--muted); max-width: 860px; margin: 0 0 18px; }
+    .cta-row { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 14px; }
+    .btn {
+      display: inline-block;
+      padding: 10px 16px;
+      border-radius: 8px;
+      font-weight: 600;
+      font-size: 14px;
+      border: 1px solid var(--border);
+      background: var(--card);
+      color: var(--text);
+    }
+    .btn.primary { background: var(--accent-strong); border-color: var(--accent-strong); color: #04131f; }
+    .btn:hover { opacity: 0.92; text-decoration: none; }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 14px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 16px;
+    }
+    .card h3 { margin: 0 0 6px; font-size: 1.02rem; }
+    .card p { margin: 0 0 10px; font-size: 0.92rem; color: var(--muted); }
+    .table-wrap { overflow-x: auto; border: 1px solid var(--border); border-radius: 10px; background: var(--surface); }
+    table { width: 100%; border-collapse: collapse; font-size: 0.9rem; min-width: 720px; }
+    th, td { padding: 10px 12px; border-bottom: 1px solid var(--border); text-align: left; vertical-align: top; }
+    th { background: var(--card); color: #cbd5e1; font-weight: 600; }
+    tr:last-child td { border-bottom: 0; }
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 0.84em;
+      background: rgba(148, 163, 184, 0.14);
+      padding: 2px 5px;
+      border-radius: 4px;
+    }
+    .note {
+      background: rgba(56, 189, 248, 0.08);
+      border: 1px solid rgba(56, 189, 248, 0.25);
+      border-radius: 10px;
+      padding: 14px 16px;
+      font-size: 0.92rem;
+      color: var(--muted);
+    }
+    footer {
+      margin-top: 40px;
+      padding-top: 20px;
+      border-top: 1px solid var(--border);
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <span class="eyebrow">Verified 2026-12-02 &middot; Pure Unitree + GUMA Ecosystem</span>
+      <h1>Awesome Unitree SDK2, ROS 2 &amp; Isaac Lab 3.0 Master Index</h1>
+      <p class="lead">
+        A verified single-page developer index covering complete <strong>Unitree Robotics</strong> platforms
+        (G1, G1+, G1 EDU, R1, H2, H2-X, As2, A2, B2, and Go2), official <code>unitree_sdk2</code> / ROS 2 Humble &amp; Jazzy / Isaac Lab 3.0 repositories,
+        <strong>7 open-source <code>v1.0.0</code> bring-up toolkits</strong>, the zero-login <strong>GUMA Robots Studio</strong> 3D virtual sandbox,
+        and the <strong>GUMA Motion Studio</strong> 7-mode performance console.
+      </p>
+      <div class="cta-row">
+        <a class="btn primary" href="https://www.lllrobots.com/en/contact.html?source=g1-edu&amp;utm_source=github_pages&amp;utm_medium=docs_index&amp;utm_campaign=awesome_unitree_sdk2_ros2">Get Itemized Unitree Quote &amp; 1-on-1 Onboarding</a>
+        <a class="btn" href="https://www.lllrobots.com/studio-demo/?utm_source=github_pages&amp;utm_medium=docs_index&amp;utm_campaign=awesome_unitree_sdk2_ros2">Launch Zero-Login 3D Sandbox (GUMA Robots Studio)</a>
+        <a class="btn" href="https://www.lllrobots.com/en/motion-studio.html?utm_source=github_pages&amp;utm_medium=docs_index&amp;utm_campaign=awesome_unitree_sdk2_ros2">Explore GUMA Motion Studio (7-Mode Console)</a>
+        <a class="btn" href="https://github.com/zbrteamo/awesome-unitree-sdk2-ros2">GitHub Repository</a>
+      </div>
+    </header>
+
+    <section>
+      <h2>1. Complete Unitree Robot Platforms &amp; Official SDK2 / ROS 2 Compatibility Matrix</h2>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Unitree Robot Platform</th>
+              <th>Primary SDK &amp; Transport</th>
+              <th>ROS 2 / Simulation Stack</th>
+              <th>Verified Engineering &amp; Procurement Boundaries</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Unitree G1 / G1+ / G1 EDU</strong><br /><a href="https://www.lllrobots.com/en/products/g1-edu.html?utm_source=github_pages&amp;utm_medium=docs_index&amp;utm_campaign=awesome_unitree_sdk2_ros2">Product Specs</a></td>
+              <td><a href="https://github.com/unitreerobotics/unitree_sdk2"><code>unitree_sdk2</code></a> (CycloneDDS 0.10.2)</td>
+              <td><a href="https://github.com/unitreerobotics/unitree_ros2"><code>unitree_ros2</code></a>, <a href="https://github.com/unitreerobotics/unitree_rl_lab"><code>unitree_rl_lab</code></a> (Isaac Lab 3.0), <a href="https://github.com/unitreerobotics/unitree_mujoco"><code>unitree_mujoco</code></a></td>
+              <td>Specify <strong>G1 EDU</strong> (23 or 29 DOF) in writing for low-level <code>rt/lowcmd</code>. On sw 1.5.3, verify <code>sport_lease</code> before locomotion (<code>#170</code>) and set <code>500ms</code> DDS lease (<code>#190</code>).</td>
+            </tr>
+            <tr>
+              <td><strong>Unitree R1 (Humanoid)</strong><br /><a href="https://www.lllrobots.com/en/insights/unitree-r1-vs-g1-developer-buying-guide.html?utm_source=github_pages&amp;utm_medium=docs_index&amp;utm_campaign=awesome_unitree_sdk2_ros2">R1 vs. G1 Guide</a></td>
+              <td><code>unitree_sdk2</code> (Humanoid)</td>
+              <td><code>unitree_ros2</code>, <code>unitree_rl_lab</code> PR <a href="https://github.com/unitreerobotics/unitree_rl_lab/pull/156"><code>#156</code></a></td>
+              <td>Confirm exact humanoid R1 SDK tier and ankle <code>rt/lowcmd</code> mapping before bench bring-up. Keep distinct from standalone arm serial SDKs.</td>
+            </tr>
+            <tr>
+              <td><strong>Unitree H2 / H2-X</strong><br /><a href="https://www.lllrobots.com/en/insights/unitree-h2-h2x-sdk2-research-delivery.html?utm_source=github_pages&amp;utm_medium=docs_index&amp;utm_campaign=awesome_unitree_sdk2_ros2">H2/H2-X Research Guide</a></td>
+              <td><code>unitree_sdk2</code> (CycloneDDS 0.10.2)</td>
+              <td><a href="https://github.com/unitreerobotics/unitree_rl_mjlab"><code>unitree_rl_mjlab</code></a>, <code>unitree_rl_lab</code> PR <code>#156</code></td>
+              <td>Full-size bipedal research, static flagship display, and custom integration only (never commercial choreography). Mandatory heavy-load gantry.</td>
+            </tr>
+            <tr>
+              <td><strong>Unitree As2 / As2 EDU</strong><br /><a href="https://www.lllrobots.com/en/insights/unitree-as2-edu-b2-go2w-industrial-tco.html?utm_source=github_pages&amp;utm_medium=docs_index&amp;utm_campaign=awesome_unitree_sdk2_ros2">Industrial TCO Guide</a></td>
+              <td><code>unitree_sdk2</code> (CycloneDDS 0.10.2)</td>
+              <td><code>unitree_ros2</code>, <code>unitree_rl_lab</code> PR <code>#156</code></td>
+              <td>Verify EDU low-level permission and <code>500ms</code> CycloneDDS lease duration for industrial development workloads.</td>
+            </tr>
+            <tr>
+              <td><strong>Unitree A2 / B2 / B2-W</strong><br /><a href="https://www.lllrobots.com/en/solutions/unitree-b2-thermal-inspection-pilot.html?utm_source=github_pages&amp;utm_medium=docs_index&amp;utm_campaign=awesome_unitree_sdk2_ros2">B2 Thermal Pilot</a></td>
+              <td><code>unitree_sdk2</code> + <a href="https://github.com/unitreerobotics/unitree_slam"><code>unitree_slam</code></a></td>
+              <td><code>unitree_ros2</code>, <code>unitree_rl_lab</code> (check PR <a href="https://github.com/unitreerobotics/unitree_rl_lab/pull/155"><code>#155</code></a> <code>libonnxruntime.so</code>)</td>
+              <td>Heavy-payload industrial quadruped inspection &amp; LiDAR SLAM. Fresh <code>unitree_rl_lab</code> clones require versioned <code>libonnxruntime.so.1.22.0</code> linking.</td>
+            </tr>
+            <tr>
+              <td><strong>Unitree Go2 EDU / Go2-W</strong><br /><a href="https://www.lllrobots.com/en/products/go2-edu.html?utm_source=github_pages&amp;utm_medium=docs_index&amp;utm_campaign=awesome_unitree_sdk2_ros2">Go2 EDU Specs</a></td>
+              <td><code>unitree_sdk2</code> + <code>unitree_sdk2_python</code></td>
+              <td><code>unitree_ros2</code> (Humble &amp; Jazzy PR <a href="https://github.com/unitreerobotics/unitree_ros2/pull/29"><code>#29</code></a>)</td>
+              <td>Specify <strong>Go2 EDU (U1&ndash;U4)</strong> for low-level SDK2. Factory Go2 / Go2-W WebRTC stacks remain excluded from remote SSH fleet automation.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section>
+      <h2>2. 7 Open-Source Unitree Toolkits (<code>v1.0.0</code> Releases &amp; Fail-Closed Auditors)</h2>
+      <div class="grid">
+        <div class="card">
+          <h3><a href="https://github.com/zbrteamo/awesome-unitree-sdk2-ros2">awesome-unitree-sdk2-ros2</a></h3>
+          <p>Flagship master index of 19 verified official <code>unitreerobotics/*</code> repos, <code>compatibility.csv</code>, 5 hardware WebP matrices, and 30 EN resources.</p>
+          <a href="https://github.com/zbrteamo/awesome-unitree-sdk2-ros2/releases/tag/v1.0.0">Download v1.0.0 (<code>compatibility.csv</code>) &rarr;</a>
+        </div>
+        <div class="card">
+          <h3><a href="https://github.com/zbrteamo/unitree-sdk2-dds-doctor">unitree-sdk2-dds-doctor</a></h3>
+          <p>Read-only <code>sport_lease</code>/FSM 802 doctor (<code>#170</code>), <code>500ms</code> CycloneDDS XML generator (<code>#190</code>), <code>Close()</code> SIGSEGV guard (<code>#197</code>), and ROS 2 Jazzy validator (<code>10/10</code> tests).</p>
+          <a href="https://github.com/zbrteamo/unitree-sdk2-dds-doctor/releases/tag/v1.0.0">Download v1.0.0 (<code>500ms</code> XML &amp; Logs) &rarr;</a>
+        </div>
+        <div class="card">
+          <h3><a href="https://github.com/zbrteamo/unitree-isaaclab3-sim2real-migrator">unitree-isaaclab3-sim2real-migrator</a></h3>
+          <p>Zero-dependency Isaac Lab 3.0 <code>.npz</code> <code>xyzw</code> quaternion auditor (<code>#153/#156</code>), fresh-clone <code>libonnxruntime.so</code> (<code>#155</code>) &amp; Eigen UB (<code>#152</code>) scanner (<code>9/9</code> tests).</p>
+          <a href="https://github.com/zbrteamo/unitree-isaaclab3-sim2real-migrator/releases/tag/v1.0.0">Download v1.0.0 (Checklist &amp; Output) &rarr;</a>
+        </div>
+        <div class="card">
+          <h3><a href="https://github.com/zbrteamo/unitree-g1-ros2-isaaclab-quickstart">unitree-g1-ros2-isaaclab-quickstart</a></h3>
+          <p>Ubuntu 24.04 &rarr; ROS 2 Humble Docker bring-up shell, fail-closed ONNX + <code>deploy.yaml</code> 23/29-DOF auditor (<code>6/6</code> tests), and Sim2Real checklists.</p>
+          <a href="https://github.com/zbrteamo/unitree-g1-ros2-isaaclab-quickstart/releases/tag/v1.0.0">Download v1.0.0 (Matrix &amp; Output) &rarr;</a>
+        </div>
+        <div class="card">
+          <h3><a href="https://github.com/zbrteamo/unitree-go2-edu-ros2-starter">unitree-go2-edu-ros2-starter</a></h3>
+          <p>Unitree Go2 EDU (U1&ndash;U4) wired Ethernet CycloneDDS XML, safe read-only ROS 2 topic probes, pass/fail logs, and AIR/PRO vs. EDU PO checklist.</p>
+          <a href="https://github.com/zbrteamo/unitree-go2-edu-ros2-starter/releases/tag/v1.0.0">Download v1.0.0 (XML &amp; Checklist) &rarr;</a>
+        </div>
+        <div class="card">
+          <h3><a href="https://github.com/zbrteamo/unitree-r1-7a-hand-eye-calibration">unitree-r1-7a-hand-eye-calibration</a></h3>
+          <p>Fail-closed <code>UniCalib v0.2.1</code> custom dataset &amp; <code>teleimager v2.1.2</code> calibration auditor (<code>8/8</code> tests) and <code>PENDING</code> bench acceptance templates.</p>
+          <a href="https://github.com/zbrteamo/unitree-r1-7a-hand-eye-calibration/releases/tag/v1.0.0">Download v1.0.0 (JSON &amp; Output) &rarr;</a>
+        </div>
+        <div class="card">
+          <h3><a href="https://github.com/zbrteamo/unitree-dev-onboarding-notes">unitree-dev-onboarding-notes</a></h3>
+          <p>Cross-model Unitree procurement checklists, JetPack 6 / UniPwn hardening notes, <code>safe_channel_guard.py</code>, and sanitized troubleshooting logs.</p>
+          <a href="https://github.com/zbrteamo/unitree-dev-onboarding-notes/releases/tag/v1.0.0">Download v1.0.0 (Field Checklist) &rarr;</a>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>3. GUMA Robotics Software Platforms &amp; Flagship English Engineering Guides</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>GUMA Robots Studio &mdash; Zero-Login 3D Sandbox</h3>
+          <p>Explore autonomous showroom navigation, 3D Point-LIO mapping, virtual safety fences, and Unitree G1 interactive deployment directly in your browser.</p>
+          <a href="https://www.lllrobots.com/studio-demo/?utm_source=github_pages&amp;utm_medium=docs_index&amp;utm_campaign=awesome_unitree_sdk2_ros2">Open 3D Sandbox &rarr;</a>
+          &nbsp;&middot;&nbsp;
+          <a href="https://www.lllrobots.com/en/studio.html?utm_source=github_pages&amp;utm_medium=docs_index&amp;utm_campaign=awesome_unitree_sdk2_ros2">24 Live Demos &rarr;</a>
+        </div>
+        <div class="card">
+          <h3>GUMA Motion Studio &mdash; 7-Mode Performance Console</h3>
+          <p>7 structured performance modes backed by a simulation-screened MuJoCo + SONIC v1.1 motion pool for standardized Unitree G1 EDU fleets.</p>
+          <a href="https://www.lllrobots.com/en/motion-studio.html?utm_source=github_pages&amp;utm_medium=docs_index&amp;utm_campaign=awesome_unitree_sdk2_ros2">View GUMA Motion Studio &rarr;</a>
+        </div>
+        <div class="card">
+          <h3>Wave-5 Day-0 Troubleshooting &amp; Procurement Guides</h3>
+          <p>
+            <a href="https://www.lllrobots.com/en/insights/unitree-sdk2-sport-lease-cyclonedds-ros2-jazzy-troubleshooting.html?utm_source=github_pages&amp;utm_medium=docs_index&amp;utm_campaign=awesome_unitree_sdk2_ros2">SDK2 sport_lease, CycloneDDS 500ms &amp; ROS 2 Jazzy</a><br />
+            <a href="https://www.lllrobots.com/en/insights/unitree-isaac-lab-3-0-migration-onnxruntime-sim2real-guide.html?utm_source=github_pages&amp;utm_medium=docs_index&amp;utm_campaign=awesome_unitree_sdk2_ros2">Isaac Lab 3.0 Migration &amp; ONNX Runtime Sim2Real</a><br />
+            <a href="https://www.lllrobots.com/en/insights/unitree-global-export-ddp-warranty-guide.html?utm_source=github_pages&amp;utm_medium=docs_index&amp;utm_campaign=awesome_unitree_sdk2_ros2">Global Export, DDP Shipping &amp; Warranty Guide</a><br />
+            <a href="https://www.lllrobots.com/en/services/unitree-g1-edu-ros2-sdk2-onboarding.html?utm_source=github_pages&amp;utm_medium=docs_index&amp;utm_campaign=awesome_unitree_sdk2_ros2">G1 EDU 1-on-1 ROS 2 &amp; SDK2 Onboarding</a>
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>4. Honest Engineering Boundaries</h2>
+      <div class="note">
+        <strong>Safety &amp; Scope Policy:</strong> All scripts linked above are strictly read-only offline validators and never issue actuator writes.
+        Real-robot deployment on physical Unitree hardware remains <code>PENDING</code> until verified on site with wired Ethernet, a load-rated physical gantry (for humanoids), and a hardware emergency stop.
+        Unitree Go2 / Go2-W factory WebRTC stacks remain excluded from remote SSH fleet automation; Unitree H2 / H2-X target full-size bipedal research and static display; the 140,946 motion clips in <strong>GUMA Motion Studio</strong> are a MuJoCo + SONIC v1.1 simulation-screened pool requiring physical floor rehearsal; scoped custom integration is supported under <strong>GUMA Embodied Brain</strong>.
+      </div>
+    </section>
+
+    <footer>
+      Maintained by <strong>GUMA Robotics (Shanghai)</strong> &middot;
+      <a href="https://www.lllrobots.com/en/contact.html?source=g1-edu&amp;utm_source=github_pages&amp;utm_medium=docs_index&amp;utm_campaign=awesome_unitree_sdk2_ros2">Request Itemized Quote / 1-on-1 Onboarding</a> &middot;
+      WhatsApp Business: <a href="https://wa.me/8619903799558">+86 199 0379 9558</a> &middot;
+      MIT (Code) &amp; CC BY 4.0 (Docs).
+    </footer>
+  </div>
+</body>
+</html>
