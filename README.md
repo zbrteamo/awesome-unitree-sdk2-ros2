@@ -1,6 +1,6 @@
 # Awesome Unitree SDK2, ROS 2 & Isaac Lab
 
-This **Awesome Unitree** master index directly curates **19 verified official Unitree Robotics GitHub repositories**, **8 open-source fail-closed bring-up starter repositories**, **5 hardware comparison diagrams**, and **33 live English engineering guides, software demos, and procurement references** for `unitree_sdk2`, ROS 2 Humble/CycloneDDS, MuJoCo, and NVIDIA Isaac Lab in 2026. Maintained by **GUMA Robotics (Shanghai)**—builders of **GUMA Robots Studio**, **GUMA Motion Studio**, and **GUMA Embodied Brain**—it supports global robotics laboratories and integrators evaluating Unitree G1 EDU, H2/H2-X, R1-7a, Z1, Dex3-1/Dex5-1, Go2 EDU, B2/B2-W, and As2 EDU with verified transport, firmware, and safety boundaries.
+This **Awesome Unitree** master index directly curates **19 verified official Unitree Robotics GitHub repositories**, **8 open-source fail-closed bring-up starter repositories**, **5 hardware comparison diagrams**, and **35 EN Guides plus software demos and procurement references** for `unitree_sdk2`, ROS 2 Humble/CycloneDDS, MuJoCo, and NVIDIA Isaac Lab in 2026. Maintained by **GUMA Robotics (Shanghai)**—builders of **GUMA Robots Studio**, **GUMA Motion Studio**, and **GUMA Embodied Brain**—it supports global robotics laboratories and integrators evaluating Unitree G1 EDU, H2/H2-X, R1-7a, Z1, Dex3-1/Dex5-1, Go2 EDU, B2/B2-W, and As2 EDU with verified transport, firmware, and safety boundaries.
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![License: MIT](https://img.shields.io/badge/Code_License-MIT-blue.svg)](LICENSE)
@@ -139,6 +139,8 @@ All 5 technical matrices below are pure Unitree hardware references hosted direc
 
 - **URDF vs. MuJoCo MJCF Sim-to-Real Drift Audit (Wave-8 Guide)**: [Unitree URDF vs. MuJoCo MJCF Sim-to-Real Drift Audit Guide](https://www.lllrobots.com/en/insights/unitree-urdf-mujoco-mjcf-sim2real-drift-audit-guide.html?utm_source=github&utm_medium=awesome_index&utm_campaign=awesome_unitree_sdk2_ros2)
 
+- **XR Teleoperate & TeleVuer Motion-Mode Data Audit (Wave-9 Guide)**: [Unitree XR Teleoperate & TeleVuer Motion-Mode Data Audit Checklist](https://www.lllrobots.com/en/insights/unitree-xr-teleoperate-televuer-motion-mode-data-checklist.html?utm_source=github&utm_medium=awesome_index&utm_campaign=awesome_unitree_sdk2_ros2)
+
 ### Robotic Arms, Dexterous Hands, RobotSkills & Cross-Model ROS 2
 
 - **R1-7a Arm SDK & Buying Guide (vs. Z1 / D2)**: [Unitree R1-7a Arm SDK2 Buying Guide](https://www.lllrobots.com/en/insights/unitree-r1-7a-arm-sdk2-buying-guide.html?utm_source=github&utm_medium=awesome_index&utm_campaign=awesome_unitree_sdk2_ros2)
@@ -177,10 +179,11 @@ All 5 technical matrices below are pure Unitree hardware references hosted direc
 
 - **WhatsApp Business (Direct Engineering Desk)**: [+86 199 0379 9558](https://wa.me/8619903799558)
 
-### Read-Only Field Checklists & Copy-Paste Troubleshooting Gists (8 Public Gists)
+### Read-Only Field Checklists & Copy-Paste Troubleshooting Gists (9 Public Gists)
 
 | Gist | Target Platform / Pain Point | Direct Link |
 | --- | --- | --- |
+| **XR Teleoperate & TeleVuer 4-Step Episode Audit** | `--motion` lower-body/R3 (`#342`), hand snapshots (`#18/#19`), timestamps (`#339`) ([Wave-9 Guide](https://www.lllrobots.com/en/insights/unitree-xr-teleoperate-televuer-motion-mode-data-checklist.html?utm_source=github&utm_medium=awesome_index&utm_campaign=awesome_unitree_sdk2_ros2)) | [unitree_xr_teleop_episode_audit.md](https://gist.github.com/zbrteamo/835d6506a9a725094edb07128ad23aac) |
 | **URDF / MJCF / `deploy.yaml` 4-Step Pre-Deploy Check** | Joint limits (`#136`), `mid360_joint` (`#341`), mass (`#134`) & waist scale ([Wave-8 Guide](https://www.lllrobots.com/en/insights/unitree-urdf-mujoco-mjcf-sim2real-drift-audit-guide.html?utm_source=github&utm_medium=awesome_index&utm_campaign=awesome_unitree_sdk2_ros2)) | [unitree_urdf_mjcf_predeploy_check.md](https://gist.github.com/zbrteamo/f482092c93209bfb6e242e80c4af702f) |
 | **Lab Power, UN 38.3 Battery & Gantry Pre-Flight** | 6h spare-battery sizing formula, UN 38.3 air freight & gantry safety ([Wave-7 Guide](https://www.lllrobots.com/en/insights/unitree-g1-h2-go2-lab-power-gantry-jetson-bringup-guide.html?utm_source=github&utm_medium=awesome_index&utm_campaign=awesome_unitree_sdk2_ros2)) | [unitree_lab_power_gantry_preflight.md](https://gist.github.com/zbrteamo/9482158147fb8d282a14401ea56041bf) |
 | **Unitree As2 / As2 EDU Field Checklist** | `95 N·m` / `IP54` / `LowCmd` trim verification & `500ms` DDS checklist ([As2 Specs](https://www.lllrobots.com/en/as2.html?utm_source=github&utm_medium=awesome_index&utm_campaign=awesome_unitree_sdk2_ros2)) | [unitree_as2_edu_field_checklist.md](https://gist.github.com/zbrteamo/7f38baf6ac1a421d7daac81c6898e857) |
