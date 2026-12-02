@@ -1,6 +1,6 @@
 # Awesome Unitree SDK2, ROS 2 & Isaac Lab
 
-This **Awesome Unitree** master index directly curates **19 verified official Unitree Robotics GitHub repositories**, **8 open-source fail-closed bring-up starter repositories**, **5 hardware comparison diagrams**, and **36 EN Guides plus software demos and procurement references** for `unitree_sdk2`, ROS 2 Humble/CycloneDDS, MuJoCo, and NVIDIA Isaac Lab in 2026. Maintained by **GUMA Robotics (Shanghai)**—builders of **GUMA Robots Studio**, **GUMA Motion Studio**, and **GUMA Embodied Brain**—it supports global robotics laboratories and integrators evaluating Unitree G1 EDU, H2/H2-X, R1-7a, Z1, Dex3-1/Dex5-1, Go2 EDU, B2/B2-W, and As2 EDU with verified transport, firmware, and safety boundaries.
+This **Awesome Unitree** master index directly curates **19 verified official Unitree Robotics GitHub repositories**, **8 open-source fail-closed bring-up starter repositories**, **5 hardware comparison diagrams**, and **37 EN Guides plus software demos and procurement references** for `unitree_sdk2`, ROS 2 Humble/CycloneDDS, MuJoCo, and NVIDIA Isaac Lab in 2026. Maintained by **GUMA Robotics (Shanghai)**—builders of **GUMA Robots Studio**, **GUMA Motion Studio**, and **GUMA Embodied Brain**—it supports global robotics laboratories and integrators evaluating Unitree G1 EDU, H2/H2-X, R1-7a, Z1, Dex3-1/Dex5-1, Go2 EDU, B2/B2-W, and As2 EDU with verified transport, firmware, and safety boundaries.
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![License: MIT](https://img.shields.io/badge/Code_License-MIT-blue.svg)](LICENSE)
@@ -134,6 +134,8 @@ All 5 technical matrices below are pure Unitree hardware references hosted direc
 - **G1 Showroom & Commercial Retail Deployment**: [Unitree G1 Showroom & Retail Deployment Guide](https://www.lllrobots.com/en/insights/unitree-g1-showroom-retail-deployment.html?utm_source=github&utm_medium=awesome_index&utm_campaign=awesome_unitree_sdk2_ros2)
 
 - **G1 Autonomous Exhibition Navigation & Box Carrying (Wave-10 Guide)**: [Unitree G1 Autonomous Exhibition Navigation & Box Carrying Guide](https://www.lllrobots.com/en/insights/unitree-g1-autonomous-exhibition-navigation-box-carrying-guide.html?utm_source=github&utm_medium=awesome_index&utm_campaign=awesome_unitree_sdk2_ros2)
+
+- **G1 & Go2 Multi-Robot Stage Show & Choreography (Wave-11 Guide)**: [Unitree G1 & Go2 Multi-Robot Stage Show & Choreography Engineering Guide](https://www.lllrobots.com/en/insights/unitree-g1-go2-multi-robot-stage-show-choreography-guide.html?utm_source=github&utm_medium=awesome_index&utm_campaign=awesome_unitree_sdk2_ros2)
 
 - **H2 / H2-X Full-Size Research Delivery**: [Unitree H2 & H2-X SDK2 Research Delivery Guide](https://www.lllrobots.com/en/insights/unitree-h2-h2x-sdk2-research-delivery.html?utm_source=github&utm_medium=awesome_index&utm_campaign=awesome_unitree_sdk2_ros2)
 
