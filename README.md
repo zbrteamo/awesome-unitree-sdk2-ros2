@@ -1,6 +1,6 @@
 # Awesome Unitree SDK2, ROS 2 & Isaac Lab
 
-This **Awesome Unitree** master index directly curates **19 verified official Unitree Robotics GitHub repositories**, **7 open-source fail-closed bring-up starter repositories**, **5 hardware comparison diagrams**, and **31 live English engineering guides, software demos, and procurement references** for `unitree_sdk2`, ROS 2 Humble/CycloneDDS, MuJoCo, and NVIDIA Isaac Lab in 2026. Maintained by **GUMA Robotics (Shanghai)**—builders of **GUMA Robots Studio**, **GUMA Motion Studio**, and **GUMA Embodied Brain**—it supports global robotics laboratories and integrators evaluating Unitree G1 EDU, H2/H2-X, R1-7a, Z1, Dex3-1/Dex5-1, Go2 EDU, B2/B2-W, and As2 EDU with verified transport, firmware, and safety boundaries.
+This **Awesome Unitree** master index directly curates **19 verified official Unitree Robotics GitHub repositories**, **8 open-source fail-closed bring-up starter repositories**, **5 hardware comparison diagrams**, and **32 live English engineering guides, software demos, and procurement references** for `unitree_sdk2`, ROS 2 Humble/CycloneDDS, MuJoCo, and NVIDIA Isaac Lab in 2026. Maintained by **GUMA Robotics (Shanghai)**—builders of **GUMA Robots Studio**, **GUMA Motion Studio**, and **GUMA Embodied Brain**—it supports global robotics laboratories and integrators evaluating Unitree G1 EDU, H2/H2-X, R1-7a, Z1, Dex3-1/Dex5-1, Go2 EDU, B2/B2-W, and As2 EDU with verified transport, firmware, and safety boundaries.
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![License: MIT](https://img.shields.io/badge/Code_License-MIT-blue.svg)](LICENSE)
@@ -10,7 +10,7 @@ This **Awesome Unitree** master index directly curates **19 verified official Un
 
 - [1. Official Unitree Robotics Repositories](#1-official-unitree-robotics-repositories)
 
-- [2. Open-Source Bring-Up & Fail-Closed Audit Starters (8-Repo Cluster)](#2-open-source-bring-up--fail-closed-audit-starters-8-repo-cluster)
+- [2. Open-Source Bring-Up & Fail-Closed Audit Starters (9-Repo Cluster)](#2-open-source-bring-up--fail-closed-audit-starters-9-repo-cluster)
 
 - [3. Verified Hardware Comparison Matrices (5 Lightweight Diagrams)](#3-verified-hardware-comparison-matrices-5-lightweight-diagrams)
 
@@ -58,9 +58,9 @@ Every upstream repository link below is verified against `github.com/unitreerobo
 | [unitreerobotics/z1_sdk](https://github.com/unitreerobotics/z1_sdk) | Official C++ / Python high-level SDK for the 6-DOF Unitree Z1 arm | Unitree Z1 / Z1 Pro (6-DOF arm) | Pairs directly with `z1_controller` over local UDP; distinct protocol from both `unitree_sdk2` and `r1-7a_sdk`. |
 | [unitreerobotics/z1_controller](https://github.com/unitreerobotics/z1_controller) | Official real-time low-level controller daemon for Unitree Z1 | Unitree Z1 / Z1 Pro (6-DOF arm) | Must be started and homed cleanly on the host connected to the Z1 arm before attaching `z1_sdk` clients. |
 
-## 2. Open-Source Bring-Up & Fail-Closed Audit Starters (8-Repo Cluster)
+## 2. Open-Source Bring-Up & Fail-Closed Audit Starters (9-Repo Cluster)
 
-To bridge the gap between upstream Unitree repositories and safe first-day hardware bring-up, **GUMA Robotics** maintains 7 focused, MIT + CC BY 4.0 starter repositories alongside this master index:
+To bridge the gap between upstream Unitree repositories and safe first-day hardware bring-up, **GUMA Robotics** maintains 8 focused, MIT + CC BY 4.0 starter repositories alongside this master index:
 
 | Starter Repository | Target Hardware | Key Engineering Deliverables | Link |
 | --- | --- | --- | --- |
@@ -71,6 +71,7 @@ To bridge the gap between upstream Unitree repositories and safe first-day hardw
 | **unitree-isaaclab3-sim2real-migrator** | Unitree G1 EDU, R1, H2/H2-X, As2 EDU | Zero-dep `.npz` `xyzw` quaternion auditor, `libonnxruntime.so` (PR `#155`) & Eigen UB (PR `#152`) clone scanner (+ 9 unit tests), and `PENDING` Isaac Lab 3.0 checklist | [zbrteamo/unitree-isaaclab3-sim2real-migrator](https://github.com/zbrteamo/unitree-isaaclab3-sim2real-migrator) |
 | **unitree-sdk2-dds-doctor** | Unitree G1 EDU, Go2 EDU, B2, As2 EDU | Read-only `sport_lease`/FSM 802 doctor, `500ms` CycloneDDS XML generator (`#190`), `SafeChannelGuard` `.Close()` wrapper (`#197`), and Ubuntu 24.04 ROS 2 Jazzy validator (+ 10 unit tests) | [zbrteamo/unitree-sdk2-dds-doctor](https://github.com/zbrteamo/unitree-sdk2-dds-doctor) |
 | **unitree-xr-teleop-dataset-auditor** | Unitree G1 EDU, R1, H2 (Complete Humanoids) | Read-only offline `xr_teleoperate`/`televuer` episode JSON auditor checking `--motion` lower-body/R3 fields (`#342`), hand snapshots (`#18/#19`), timestamps (`#339`), and camera skew (+ 10 unit tests) | [zbrteamo/unitree-xr-teleop-dataset-auditor](https://github.com/zbrteamo/unitree-xr-teleop-dataset-auditor) |
+| **unitree-urdf-mjcf-drift-auditor** | Unitree G1 / G1 EDU, H2 / H2-X, R1 (Complete Humanoids) | Read-only offline URDF-vs-MJCF & `deploy.yaml` drift auditor catching wrist/ankle limits (`#136`), `mid360_joint` (`#341`), mass drift (`#134`) & waist scale (`#32/#68`, + 10 unit tests) | [zbrteamo/unitree-urdf-mjcf-drift-auditor](https://github.com/zbrteamo/unitree-urdf-mjcf-drift-auditor) |
 
 ## 3. Verified Hardware Comparison Matrices (5 Lightweight Diagrams)
 
@@ -166,16 +167,19 @@ All 5 technical matrices below are pure Unitree hardware references hosted direc
 
 - **Global Export, DDP Shipping & Warranty Guide**: [Unitree Global Export, DDP & Warranty Guide](https://www.lllrobots.com/en/insights/unitree-global-export-ddp-warranty-guide.html?utm_source=github&utm_medium=awesome_index&utm_campaign=awesome_unitree_sdk2_ros2)
 
+- **Lab Power, UN 38.3 Batteries, Gantry & Jetson Bring-Up (Wave-7 Guide)**: [Unitree G1, H2 & Go2 Lab Power, Gantry & Jetson Bring-Up Guide](https://www.lllrobots.com/en/insights/unitree-g1-h2-go2-lab-power-gantry-jetson-bringup-guide.html?utm_source=github&utm_medium=awesome_index&utm_campaign=awesome_unitree_sdk2_ros2)
+
 - **Request Global Hardware Quote or 1-on-1 SDK2 / ROS 2 Onboarding**: <https://www.lllrobots.com/en/contact.html?utm_source=github&utm_medium=awesome_index&utm_campaign=awesome_unitree_sdk2_ros2>
 
 - **English Portal**: <https://www.lllrobots.com/en/?utm_source=github&utm_medium=awesome_index&utm_campaign=awesome_unitree_sdk2_ros2>
 
 - **WhatsApp Business (Direct Engineering Desk)**: [+86 199 0379 9558](https://wa.me/8619903799558)
 
-### Read-Only Field Checklists & Copy-Paste Troubleshooting Gists (6 Public Gists)
+### Read-Only Field Checklists & Copy-Paste Troubleshooting Gists (7 Public Gists)
 
 | Gist | Target Platform / Pain Point | Direct Link |
 | --- | --- | --- |
+| **Lab Power, UN 38.3 Battery & Gantry Pre-Flight** | 6h spare-battery sizing formula, UN 38.3 air freight & gantry safety ([Wave-7 Guide](https://www.lllrobots.com/en/insights/unitree-g1-h2-go2-lab-power-gantry-jetson-bringup-guide.html?utm_source=github&utm_medium=awesome_index&utm_campaign=awesome_unitree_sdk2_ros2)) | [unitree_lab_power_gantry_preflight.md](https://gist.github.com/zbrteamo/9482158147fb8d282a14401ea56041bf) |
 | **Unitree As2 / As2 EDU Field Checklist** | `95 N·m` / `IP54` / `LowCmd` trim verification & `500ms` DDS checklist ([As2 Specs](https://www.lllrobots.com/en/as2.html?utm_source=github&utm_medium=awesome_index&utm_campaign=awesome_unitree_sdk2_ros2)) | [unitree_as2_edu_field_checklist.md](https://gist.github.com/zbrteamo/7f38baf6ac1a421d7daac81c6898e857) |
 | **Unitree G1+ vs. G1 EDU Matrix** | G1+ upgrades, external power & SDK2 access boundaries ([G1+ Specs](https://www.lllrobots.com/en/products/g1-plus.html?utm_source=github&utm_medium=awesome_index&utm_campaign=awesome_unitree_sdk2_ros2)) | [unitree_g1_plus_vs_g1_edu_matrix.md](https://gist.github.com/zbrteamo/be5d1b0c8be4d0f18a76bfcf438fcad3) |
 | **LeRobot, Teleimager & UniCalib Pre-Flight** | Read-only `GIT_LFS_SKIP_SMUDGE=1`, Python 3.10–3.12 & URDF SHA-256 check (`bash -n` verified) | [unitree_lerobot_teleimager_preflight.sh](https://gist.github.com/zbrteamo/a4a7ab15893f33c64d511e510ebca1e8) |
