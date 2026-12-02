@@ -104,6 +104,8 @@ All 5 technical matrices below are pure Unitree hardware references hosted direc
 | **Unitree G1 EDU Hardware & Export** | [Unitree G1 EDU Official Product Page](https://www.lllrobots.com/en/products/g1-edu.html?utm_source=github&utm_medium=awesome_index&utm_campaign=awesome_unitree_sdk2_ros2) | Comparing 23-DOF vs. 29-DOF G1 EDU tiers, Orin compute, and Dex3-1 / Dex5-1 options |
 | **G1 EDU 1-on-1 ROS 2 & SDK2 Onboarding** | [Unitree G1 EDU ROS 2 & SDK2 Onboarding Service](https://www.lllrobots.com/en/services/unitree-g1-edu-ros2-sdk2-onboarding.html?utm_source=github&utm_medium=awesome_index&utm_campaign=awesome_unitree_sdk2_ros2) | Remote engineering bring-up, CycloneDDS setup, and Isaac Lab sim-to-real coaching |
 | **Unitree Go2 EDU (U1–U4) Hardware** | [Unitree Go2 EDU Official Product Page](https://www.lllrobots.com/en/products/go2-edu.html?utm_source=github&utm_medium=awesome_index&utm_campaign=awesome_unitree_sdk2_ros2) | Verifying U1–U4 Jetson Orin, 4D LiDAR L2, and EDU SDK2 eligibility before ordering |
+| **Unitree G1+ Upgraded Humanoid** | [Unitree G1+ Official Product Page](https://www.lllrobots.com/en/products/g1-plus.html?utm_source=github&utm_medium=awesome_index&utm_campaign=awesome_unitree_sdk2_ros2) | Comparing G1+ head/structural upgrades, external power options, and G1+ EDU SDK2 tiers |
+| **Unitree As2 Industrial Quadruped** | [Unitree As2 Official Product Page](https://www.lllrobots.com/en/as2.html?utm_source=github&utm_medium=awesome_index&utm_campaign=awesome_unitree_sdk2_ros2) | Reviewing As2 AIR/PRO/X/EDU (`95 N·m`, `IP54`) specs and `LowCmd` / Isaac Lab 3.0 readiness |
 | **Unitree R1-7a 7-Axis Robotic Arm** | [Unitree R1-7a Official Product Page](https://www.lllrobots.com/en/products/r1-7a.html?utm_source=github&utm_medium=awesome_index&utm_campaign=awesome_unitree_sdk2_ros2) | Scoping standalone 7-DOF manipulation benches, `r1-7a_sdk`, and hand-eye calibration |
 | **Unitree B2 Thermal Inspection Pilot** | [Unitree B2 Thermal Inspection Pilot Solution](https://www.lllrobots.com/en/solutions/unitree-b2-thermal-inspection-pilot.html?utm_source=github&utm_medium=awesome_index&utm_campaign=awesome_unitree_sdk2_ros2) | Planning industrial heavy-payload inspection, LiDAR SLAM, and thermal payload pilots |
 
@@ -166,6 +168,17 @@ All 5 technical matrices below are pure Unitree hardware references hosted direc
 - **English Portal**: <https://www.lllrobots.com/en/?utm_source=github&utm_medium=awesome_index&utm_campaign=awesome_unitree_sdk2_ros2>
 
 - **WhatsApp Business (Direct Engineering Desk)**: [+86 199 0379 9558](https://wa.me/8619903799558)
+
+### Read-Only Field Checklists & Copy-Paste Troubleshooting Gists (6 Public Gists)
+
+| Gist | Target Platform / Pain Point | Direct Link |
+| --- | --- | --- |
+| **Unitree As2 / As2 EDU Field Checklist** | `95 N·m` / `IP54` / `LowCmd` trim verification & `500ms` DDS checklist ([As2 Specs](https://www.lllrobots.com/en/as2.html?utm_source=github&utm_medium=awesome_index&utm_campaign=awesome_unitree_sdk2_ros2)) | [unitree_as2_edu_field_checklist.md](https://gist.github.com/zbrteamo/7f38baf6ac1a421d7daac81c6898e857) |
+| **Unitree G1+ vs. G1 EDU Matrix** | G1+ upgrades, external power & SDK2 access boundaries ([G1+ Specs](https://www.lllrobots.com/en/products/g1-plus.html?utm_source=github&utm_medium=awesome_index&utm_campaign=awesome_unitree_sdk2_ros2)) | [unitree_g1_plus_vs_g1_edu_matrix.md](https://gist.github.com/zbrteamo/be5d1b0c8be4d0f18a76bfcf438fcad3) |
+| **LeRobot, Teleimager & UniCalib Pre-Flight** | Read-only `GIT_LFS_SKIP_SMUDGE=1`, Python 3.10–3.12 & URDF SHA-256 check (`bash -n` verified) | [unitree_lerobot_teleimager_preflight.sh](https://gist.github.com/zbrteamo/a4a7ab15893f33c64d511e510ebca1e8) |
+| **Go2 / G1 EDU `500ms` CycloneDDS XML** | Eliminates 100s ghost-reader unicast flooding (`unitree_sdk2_python#190`) | [unitree_go2_edu_cyclonedds_500ms.xml](https://gist.github.com/zbrteamo/a7172d1090f96527c96cf754d3dc77eb) |
+| **Isaac Lab 3.0 `.npz` `xyzw` Checker** | Zero-dependency Python auditor catching legacy `wxyz` / missing `quat_order` (`#153/#156`) | [unitree_isaaclab3_quat_xyzw_check.py](https://gist.github.com/zbrteamo/3f57839f9bb0876117852c4eebfbe99b) |
+| **G1 EDU ROS 2 Read-Only Pre-Flight** | 4 standard read-only Linux / ROS 2 diagnostics (`bash -n` verified, zero actuator writes) | [unitree_g1_edu_ros2_readonly_preflight.sh](https://gist.github.com/zbrteamo/c5b7992bb573b048f236141980730a4c) |
 
 ## 5. Honest Architecture & Safety Boundaries
 

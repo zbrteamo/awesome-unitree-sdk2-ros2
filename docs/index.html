@@ -193,7 +193,7 @@
           </thead>
           <tbody>
             <tr>
-              <td><strong>Unitree G1 / G1+ / G1 EDU</strong><br /><a href="https://www.lllrobots.com/en/products/g1-edu.html?utm_source=github_pages&amp;utm_medium=docs_index&amp;utm_campaign=awesome_unitree_sdk2_ros2">Product Specs</a></td>
+              <td><strong>Unitree G1 / G1+ / G1 EDU</strong><br /><a href="https://www.lllrobots.com/en/products/g1-edu.html?utm_source=github_pages&amp;utm_medium=docs_index&amp;utm_campaign=awesome_unitree_sdk2_ros2">G1 EDU Specs</a> &middot; <a href="https://www.lllrobots.com/en/products/g1-plus.html?utm_source=github_pages&amp;utm_medium=docs_index&amp;utm_campaign=awesome_unitree_sdk2_ros2">G1+ Specs</a></td>
               <td><a href="https://github.com/unitreerobotics/unitree_sdk2"><code>unitree_sdk2</code></a> (CycloneDDS 0.10.2)</td>
               <td><a href="https://github.com/unitreerobotics/unitree_ros2"><code>unitree_ros2</code></a>, <a href="https://github.com/unitreerobotics/unitree_rl_lab"><code>unitree_rl_lab</code></a> (Isaac Lab 3.0), <a href="https://github.com/unitreerobotics/unitree_mujoco"><code>unitree_mujoco</code></a></td>
               <td>Specify <strong>G1 EDU</strong> (23 or 29 DOF) in writing for low-level <code>rt/lowcmd</code>. On sw 1.5.3, verify <code>sport_lease</code> before locomotion (<code>#170</code>) and set <code>500ms</code> DDS lease (<code>#190</code>).</td>
@@ -211,7 +211,7 @@
               <td>Full-size bipedal research, static flagship display, and custom integration only (never commercial choreography). Mandatory heavy-load gantry.</td>
             </tr>
             <tr>
-              <td><strong>Unitree As2 / As2 EDU</strong><br /><a href="https://www.lllrobots.com/en/insights/unitree-as2-edu-b2-go2w-industrial-tco.html?utm_source=github_pages&amp;utm_medium=docs_index&amp;utm_campaign=awesome_unitree_sdk2_ros2">Industrial TCO Guide</a></td>
+              <td><strong>Unitree As2 / As2 EDU</strong><br /><a href="https://www.lllrobots.com/en/as2.html?utm_source=github_pages&amp;utm_medium=docs_index&amp;utm_campaign=awesome_unitree_sdk2_ros2">As2 Official Specs</a> &middot; <a href="https://www.lllrobots.com/en/insights/unitree-as2-edu-b2-go2w-industrial-tco.html?utm_source=github_pages&amp;utm_medium=docs_index&amp;utm_campaign=awesome_unitree_sdk2_ros2">TCO Guide</a></td>
               <td><code>unitree_sdk2</code> (CycloneDDS 0.10.2)</td>
               <td><code>unitree_ros2</code>, <code>unitree_rl_lab</code> PR <code>#156</code></td>
               <td>Verify EDU low-level permission and <code>500ms</code> CycloneDDS lease duration for industrial development workloads.</td>
@@ -295,14 +295,46 @@
             <a href="https://www.lllrobots.com/en/insights/unitree-sdk2-sport-lease-cyclonedds-ros2-jazzy-troubleshooting.html?utm_source=github_pages&amp;utm_medium=docs_index&amp;utm_campaign=awesome_unitree_sdk2_ros2">SDK2 sport_lease, CycloneDDS 500ms &amp; ROS 2 Jazzy</a><br />
             <a href="https://www.lllrobots.com/en/insights/unitree-isaac-lab-3-0-migration-onnxruntime-sim2real-guide.html?utm_source=github_pages&amp;utm_medium=docs_index&amp;utm_campaign=awesome_unitree_sdk2_ros2">Isaac Lab 3.0 Migration &amp; ONNX Runtime Sim2Real</a><br />
             <a href="https://www.lllrobots.com/en/insights/unitree-global-export-ddp-warranty-guide.html?utm_source=github_pages&amp;utm_medium=docs_index&amp;utm_campaign=awesome_unitree_sdk2_ros2">Global Export, DDP Shipping &amp; Warranty Guide</a><br />
-            <a href="https://www.lllrobots.com/en/services/unitree-g1-edu-ros2-sdk2-onboarding.html?utm_source=github_pages&amp;utm_medium=docs_index&amp;utm_campaign=awesome_unitree_sdk2_ros2">G1 EDU 1-on-1 ROS 2 &amp; SDK2 Onboarding</a>
+            <a href="https://www.lllrobots.com/en/services/unitree-g1-edu-ros2-sdk2-onboarding.html?utm_source=github_pages&amp;utm_medium=docs_index&amp;utm_campaign=awesome_unitree_sdk2_ros2">G1 EDU 1-on-1 ROS 2 &amp; SDK2 Onboarding</a><br />
+            <a href="https://www.lllrobots.com/en/insights/unitree-unicalib-r1-7a-teleimager-hand-eye-calibration-guide.html?utm_source=github_pages&amp;utm_medium=docs_index&amp;utm_campaign=awesome_unitree_sdk2_ros2">UniCalib v0.2.1 &amp; Teleimager Hand-Eye Guide</a><br />
+            <a href="https://www.lllrobots.com/en/insights/unitree-dex3-dex5-hands-lerobot-guide.html?utm_source=github_pages&amp;utm_medium=docs_index&amp;utm_campaign=awesome_unitree_sdk2_ros2">Unitree LeRobot &amp; Dexterous Manipulation Guide</a>
           </p>
         </div>
       </div>
     </section>
 
     <section>
-      <h2>4. Honest Engineering Boundaries</h2>
+      <h2>4. 6 Copy-Paste Read-Only Gists (As2, G1+, Teleimager &amp; DDS)</h2>
+      <div class="grid">
+        <div class="card">
+          <h3><a href="https://gist.github.com/zbrteamo/7f38baf6ac1a421d7daac81c6898e857">unitree_as2_edu_field_checklist.md</a></h3>
+          <p>Unitree As2 AIR/PRO/X/EDU (<code>95 N&middot;m</code> / <code>IP54</code> / <code>LowCmd</code>) selection &amp; read-only bring-up checklist.</p>
+        </div>
+        <div class="card">
+          <h3><a href="https://gist.github.com/zbrteamo/be5d1b0c8be4d0f18a76bfcf438fcad3">unitree_g1_plus_vs_g1_edu_matrix.md</a></h3>
+          <p>Unitree G1+ vs. G1 EDU hardware upgrades, external power options, and <code>unitree_sdk2</code> access matrix.</p>
+        </div>
+        <div class="card">
+          <h3><a href="https://gist.github.com/zbrteamo/a4a7ab15893f33c64d511e510ebca1e8">unitree_lerobot_teleimager_preflight.sh</a></h3>
+          <p>Read-only <code>GIT_LFS_SKIP_SMUDGE=1</code>, <code>UniCalib v0.2.1</code> &amp; <code>teleimager v2.1.2</code> pre-flight check (<code>bash -n</code> verified).</p>
+        </div>
+        <div class="card">
+          <h3><a href="https://gist.github.com/zbrteamo/a7172d1090f96527c96cf754d3dc77eb">unitree_go2_edu_cyclonedds_500ms.xml</a></h3>
+          <p>Pinned <code>500ms</code> CycloneDDS lease XML fixing 100s ghost-reader unicast floods (<code>#190</code>).</p>
+        </div>
+        <div class="card">
+          <h3><a href="https://gist.github.com/zbrteamo/3f57839f9bb0876117852c4eebfbe99b">unitree_isaaclab3_quat_xyzw_check.py</a></h3>
+          <p>Zero-dependency Isaac Lab 3.0 <code>.npz</code> <code>xyzw</code> quaternion order checker (<code>#153/#156</code>).</p>
+        </div>
+        <div class="card">
+          <h3><a href="https://gist.github.com/zbrteamo/c5b7992bb573b048f236141980730a4c">unitree_g1_edu_ros2_readonly_preflight.sh</a></h3>
+          <p>4 standard read-only ROS 2 / Linux diagnostics for wired Unitree G1 EDU (zero actuator writes).</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>5. Honest Engineering Boundaries</h2>
       <div class="note">
         <strong>Safety &amp; Scope Policy:</strong> All scripts linked above are strictly read-only offline validators and never issue actuator writes.
         Real-robot deployment on physical Unitree hardware remains <code>PENDING</code> until verified on site with wired Ethernet, a load-rated physical gantry (for humanoids), and a hardware emergency stop.
