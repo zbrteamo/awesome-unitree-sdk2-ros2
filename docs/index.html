@@ -197,6 +197,19 @@
       </div>
     </header>
 
+    <!-- WHATS_NEW_20261204:START -->
+    <section>
+      <h2>What's New (2026-12-04 &middot; Day-0 Upstream Sync)</h2>
+      <div class="note">
+        <ul style="margin:0; padding-left:18px;">
+          <li><strong><code>unitree_rl_lab</code> PR <a href="https://github.com/unitreerobotics/unitree_rl_lab/pull/156">#156</a> merged into <code>isaaclab3.0</code> (<code>746ccdfbd3</code>)</strong>: Adds <strong>Unitree R1</strong>, <strong>H2</strong>, and <strong>As2</strong> velocity tasks (<code>Unitree-{R1,H2,As2}-Velocity*</code>), local C++ deploy configs (<code>deploy/robots/{r1,h2,as2}/</code>), and split <code>policy.onnx</code> + <code>policy.onnx.data</code> exports alongside updated G1-29dof and Go2 tasks.</li>
+          <li><strong><a href="https://github.com/zbrteamo/unitree-isaaclab3-sim2real-migrator/releases/tag/v1.1.0"><code>unitree-isaaclab3-sim2real-migrator v1.1.0</code></a> Released (15/15 unit tests PASS)</strong>: Ships <code>audit_isaaclab3_branch_and_deploy.py</code> covering all 5 <code>isaaclab3.0</code> robots (<code>R1 24/31</code>, <code>H2 29/31</code>, <code>As2 12/12</code>, <code>G1 29/29</code>, <code>Go2 12/12</code>) and sibling <code>policy.onnx.data</code> verification.</li>
+          <li><strong><code>unitree_sim_isaaclab</code> Launcher + MCP Server (<a href="https://github.com/unitreerobotics/unitree_sim_isaaclab/commit/ed44f88ee4"><code>ed44f88ee4</code></a>)</strong>: Adds a Launcher utility for simplified startup/task creation and integrates an MCP service for agent-driven simulation control.</li>
+        </ul>
+      </div>
+    </section>
+    <!-- WHATS_NEW_20261204:END -->
+
     <section>
       <h2>1. Complete Unitree Robot Platforms &amp; Official SDK2 / ROS 2 Compatibility Matrix</h2>
       <div class="table-wrap">
@@ -277,7 +290,7 @@
         <div class="card">
           <h3><a href="https://github.com/zbrteamo/unitree-isaaclab3-sim2real-migrator">unitree-isaaclab3-sim2real-migrator</a></h3>
           <p>Zero-dependency Isaac Lab 3.0 <code>.npz</code> <code>xyzw</code> quaternion auditor (<code>#153/#156</code>), fresh-clone <code>libonnxruntime.so</code> (<code>#155</code>) &amp; Eigen UB (<code>#152</code>) scanner (<code>9/9</code> tests).</p>
-          <a href="https://github.com/zbrteamo/unitree-isaaclab3-sim2real-migrator/releases/tag/v1.0.0">Download v1.0.0 (Checklist &amp; Output) &rarr;</a>
+          <a href="https://github.com/zbrteamo/unitree-isaaclab3-sim2real-migrator/releases/tag/v1.1.0">Download v1.0.0 (Checklist &amp; Output) &rarr;</a>
         </div>
         <div class="card">
           <h3><a href="https://github.com/zbrteamo/unitree-g1-ros2-isaaclab-quickstart">unitree-g1-ros2-isaaclab-quickstart</a></h3>
