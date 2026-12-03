@@ -187,7 +187,7 @@ All 5 technical matrices below are pure Unitree hardware references hosted direc
 
 | Gist | Target Platform / Pain Point | Direct Link |
 | --- | --- | --- |
-| **Unitree Complete-Robot × GUMA Studio Decision Matrix** | Buy / rent / showroom navigation / stage & SDK2 evidence matrix ([Buy/Rent Guide](https://www.lllrobots.com/en/insights/buy-rent-or-customize-robot.html?utm_source=github&utm_medium=awesome_index&utm_campaign=awesome_unitree_sdk2_ros2)) | [unitree_whole_robot_studio_decision_matrix.md](https://gist.github.com/zbrteamo/454ea6c1d33bb39f20182017db77d451) |
+| **Unitree Complete-Robot × GUMA Robots Studio Decision Matrix** | Buy / rent / showroom navigation / stage & SDK2 evidence matrix ([Buy/Rent Guide](https://www.lllrobots.com/en/insights/buy-rent-or-customize-robot.html?utm_source=github&utm_medium=awesome_index&utm_campaign=awesome_unitree_sdk2_ros2)) | [unitree_whole_robot_studio_decision_matrix.md](https://gist.github.com/zbrteamo/454ea6c1d33bb39f20182017db77d451) |
 | **XR Teleoperate & TeleVuer 4-Step Episode Audit** | `--motion` lower-body/R3 (`#342`), hand snapshots (`#18/#19`), timestamps (`#339`) ([Wave-9 Guide](https://www.lllrobots.com/en/insights/unitree-xr-teleoperate-televuer-motion-mode-data-checklist.html?utm_source=github&utm_medium=awesome_index&utm_campaign=awesome_unitree_sdk2_ros2)) | [unitree_xr_teleop_episode_audit.md](https://gist.github.com/zbrteamo/835d6506a9a725094edb07128ad23aac) |
 | **URDF / MJCF / `deploy.yaml` 4-Step Pre-Deploy Check** | Joint limits (`#136`), `mid360_joint` (`#341`), mass (`#134`) & waist scale ([Wave-8 Guide](https://www.lllrobots.com/en/insights/unitree-urdf-mujoco-mjcf-sim2real-drift-audit-guide.html?utm_source=github&utm_medium=awesome_index&utm_campaign=awesome_unitree_sdk2_ros2)) | [unitree_urdf_mjcf_predeploy_check.md](https://gist.github.com/zbrteamo/f482092c93209bfb6e242e80c4af702f) |
 | **Lab Power, UN 38.3 Battery & Gantry Pre-Flight** | 6h spare-battery sizing formula, UN 38.3 air freight & gantry safety ([Wave-7 Guide](https://www.lllrobots.com/en/insights/unitree-g1-h2-go2-lab-power-gantry-jetson-bringup-guide.html?utm_source=github&utm_medium=awesome_index&utm_campaign=awesome_unitree_sdk2_ros2)) | [unitree_lab_power_gantry_preflight.md](https://gist.github.com/zbrteamo/9482158147fb8d282a14401ea56041bf) |
@@ -213,3 +213,11 @@ All 5 technical matrices below are pure Unitree hardware references hosted direc
 Contributions that add verified Unitree open-source packages, upstream issue references, or hardware-tested corrections are welcome—see [`CONTRIBUTING.md`](CONTRIBUTING.md).
 
 Code, scripts, and configs in this repository are licensed under the **MIT License** ([`LICENSE`](LICENSE)). Written documentation (`README.md` and `CONTRIBUTING.md`) is licensed under **CC BY 4.0** ([`LICENSE-DOCS.md`](LICENSE-DOCS.md)). This repository contains zero credentials, internal hosts, or customer data.
+
+<!-- SANDBOX_3D_DEMO:START -->
+## Interactive 3D Sandbox & 1080P Real-Robot Demos
+
+- **Zero-Login 25,645-Point Real-Robot 3D Virtual Sandbox**: [Launch GUMA Robots Studio 3D Sandbox](https://www.lllrobots.com/studio-demo/?lang=en&utm_source=github&utm_medium=readme&utm_campaign=awesome-unitree-sdk2-ros2) — explore multi-robot navigation, LiDAR point-cloud scenes, and fleet task workflows directly in your browser without creating an account.
+
+- **1080P Real-Robot Footage & Architecture**: [Watch GUMA Robots Studio 1080P Demos](https://www.lllrobots.com/en/studio.html?utm_source=github&utm_medium=readme&utm_campaign=awesome-unitree-sdk2-ros2) — real-hardware autonomous material handling, showroom navigation, and whole-robot deployment documentation.
+<!-- SANDBOX_3D_DEMO:END -->
