@@ -6,6 +6,17 @@ This **Awesome Unitree** master index directly curates **19 verified official Un
 [![License: MIT](https://img.shields.io/badge/Code_License-MIT-blue.svg)](LICENSE)
 [![License: CC BY 4.0](https://img.shields.io/badge/Docs_License-CC_BY_4.0-lightgrey.svg)](LICENSE-DOCS.md)
 
+
+<!-- WHATS_NEW_20261204:START -->
+## What's New (2026-12-04)
+
+- **`unitree_rl_lab` PR [`#156`](https://github.com/unitreerobotics/unitree_rl_lab/pull/156) merged into `isaaclab3.0` (`746ccdfbd3`)**: Adds **`Unitree-R1-Velocity*`**, **`Unitree-H2-Velocity*`**, and **`Unitree-As2-Velocity*`** tasks (Manager / Flat / Flat-Direct) alongside updated `G1-29dof` and `Go2` velocity tasks, local C++ deploy trees (`deploy/robots/{r1,h2,as2}/`), and split `policy.onnx` + `policy.onnx.data` exports.
+
+- **`unitree-isaaclab3-sim2real-migrator` [`v1.1.0`](https://github.com/zbrteamo/unitree-isaaclab3-sim2real-migrator/releases/tag/v1.1.0) Released (`15/15` unit tests PASS)**: Adds `scripts/audit_isaaclab3_branch_and_deploy.py` to statically validate `isaaclab3.0` task IDs, per-robot `deploy.yaml` joint/motor dimensions (`R1: 24/31`, `H2: 29/31`, `As2: 12/12`, `G1: 29/29`, `Go2: 12/12`), and sibling `policy.onnx.data` files.
+
+- **`unitree_sim_isaaclab` Launcher + MCP Server ([`ed44f88ee4`](https://github.com/unitreerobotics/unitree_sim_isaaclab/commit/ed44f88ee4))**: Upstream added a Launcher tool to simplify startup/task creation and integrated an MCP service for agent-driven simulation workflows (`README.md`, `upload_assets.sh`).
+<!-- WHATS_NEW_20261204:END -->
+
 ## Contents
 
 - [1. Official Unitree Robotics Repositories](#1-official-unitree-robotics-repositories)
