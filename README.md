@@ -10,11 +10,13 @@ This **Awesome Unitree** master index directly curates **19 verified official Un
 <!-- WHATS_NEW_20261204:START -->
 ## What's New (2026-12-04)
 
+- **10 Live 1080P Software Walkthroughs Now Live**: Explore **[GUMA Motion Studio (6 Live 1080P Walkthroughs)](https://www.lllrobots.com/en/motion-studio.html?utm_source=github&utm_medium=gh_pages&utm_campaign=live_1080p_software_demos)** — 3-robot sci-fi stage play preview, 4-robot formation dance, `140,966` SONIC 1.1 Motion Library 3D browse, and `57,321` choreography segments at `0.8x/1.0x/1.25x` physical audit — plus **[GUMA Robots Studio (4 Live 1080P Console Walkthroughs)](https://www.lllrobots.com/en/studio.html?utm_source=github&utm_medium=gh_pages&utm_campaign=live_1080p_software_demos)** covering the 9-layer semantic map & 6 safety fences, 6-joint dexterous hand panel, CAD/PDF floorplan prior (`3.4mm` residual), and multi-robot fleet timeline.
+
 - **Day-0 Full Engineering Walkthrough (`38` EN Guides)**: **[Unitree R1, H2 & As2 Isaac Lab 3.0 + MCP Server Guide](https://www.lllrobots.com/en/insights/unitree-r1-h2-as2-isaac-lab-3-0-mcp-server-guide.html?utm_source=github&utm_medium=gh_pages&utm_campaign=wave12_isaaclab3_mcp)** — code-verified ONNX Runtime tensor checks, `deploy.yaml` joint/motor slot dimensions (`R1 24/31`, `H2 29/31`, `As2 12/12`), and live `unitree_sim_isaaclab` MCP server handshake.
 
-- **`unitree_rl_lab` PR [`#156`](https://github.com/unitreerobotics/unitree_rl_lab/pull/156) merged into `isaaclab3.0` (`746ccdfbd3`)**: Adds **`Unitree-R1-Velocity*`**, **`Unitree-H2-Velocity*`**, and **`Unitree-As2-Velocity*`** tasks (Manager / Flat / Flat-Direct) alongside updated `G1-29dof` and `Go2` velocity tasks, local C++ deploy trees (`deploy/robots/{r1,h2,as2}/`), and split `policy.onnx` + `policy.onnx.data` exports.
+- **`unitree_rl_lab` PR [`#156`](https://github.com/unitreerobotics/unitree_rl_lab/pull/156) merged into `isaaclab3.0` (`746ccdfbd3`)**: Adds **`Unitree-R1-Velocity*`**, **`Unitree-H2-Velocity*`**, and **`Unitree-As2-Velocity*`** tasks alongside updated `G1-29dof` and `Go2` velocity tasks, local C++ deploy trees (`deploy/robots/{r1,h2,as2}/`), and split `policy.onnx` + `policy.onnx.data` exports.
 
-- **`unitree-isaaclab3-sim2real-migrator` [`v1.1.0`](https://github.com/zbrteamo/unitree-isaaclab3-sim2real-migrator/releases/tag/v1.1.0) Released (`15/15` unit tests PASS)**: Adds `scripts/audit_isaaclab3_branch_and_deploy.py` to statically validate `isaaclab3.0` task IDs, per-robot `deploy.yaml` joint/motor dimensions, and sibling `policy.onnx.data` files.
+- **`unitree-isaaclab3-sim2real-migrator` [`v1.1.0`](https://github.com/zbrteamo/unitree-isaaclab3-sim2real-migrator/releases/tag/v1.1.0) Released (`15/15` unit tests PASS)**: Adds `scripts/audit_isaaclab3_branch_and_deploy.py` validating all 5 `isaaclab3.0` robots and sibling `policy.onnx.data` weights.
 
 - **`unitree_sim_isaaclab` Launcher + MCP Server ([`ed44f88ee4`](https://github.com/unitreerobotics/unitree_sim_isaaclab/commit/ed44f88ee4))**: Upstream added a Launcher tool to simplify startup/task creation and integrated an MCP service for agent-driven simulation workflows (`README.md`, `upload_assets.sh`).
 <!-- WHATS_NEW_20261204:END -->
@@ -228,9 +230,11 @@ Contributions that add verified Unitree open-source packages, upstream issue ref
 Code, scripts, and configs in this repository are licensed under the **MIT License** ([`LICENSE`](LICENSE)). Written documentation (`README.md` and `CONTRIBUTING.md`) is licensed under **CC BY 4.0** ([`LICENSE-DOCS.md`](LICENSE-DOCS.md)). This repository contains zero credentials, internal hosts, or customer data.
 
 <!-- SANDBOX_3D_DEMO:START -->
-## Interactive 3D Sandbox & 1080P Real-Robot Demos
+## Interactive 3D Sandbox & 10 Live 1080P Software Walkthroughs
 
 - **Zero-Login 25,645-Point Real-Robot 3D Virtual Sandbox**: [Launch GUMA Robots Studio 3D Sandbox](https://www.lllrobots.com/studio-demo/?lang=en&utm_source=github&utm_medium=readme&utm_campaign=awesome-unitree-sdk2-ros2) — explore multi-robot navigation, LiDAR point-cloud scenes, and fleet task workflows directly in your browser without creating an account.
 
-- **1080P Real-Robot Footage & Architecture**: [Watch GUMA Robots Studio 1080P Demos](https://www.lllrobots.com/en/studio.html?utm_source=github&utm_medium=readme&utm_campaign=awesome-unitree-sdk2-ros2) — real-hardware autonomous material handling, showroom navigation, and whole-robot deployment documentation.
+- **GUMA Robots Studio — 4 Live 1080P Console Walkthroughs**: [Watch GUMA Robots Studio 1080P Console Demos](https://www.lllrobots.com/en/studio.html?utm_source=github&utm_medium=gh_pages&utm_campaign=live_1080p_software_demos) — 9-layer semantic map & 6 electronic safety fences, 6-joint dexterous hand control, CAD/PDF floorplan prior (`3.4mm` residual), and multi-robot fleet timeline.
+
+- **GUMA Motion Studio — 6 Live 1080P Software Walkthroughs**: [Watch GUMA Motion Studio 1080P Demos](https://www.lllrobots.com/en/motion-studio.html?utm_source=github&utm_medium=gh_pages&utm_campaign=live_1080p_software_demos) — 3-robot sci-fi stage play preview, 4-robot formation dance, `140,966` SONIC 1.1 Motion Library 3D browse, and `57,321` choreography segments at `0.8x/1.0x/1.25x` physical audit.
 <!-- SANDBOX_3D_DEMO:END -->
