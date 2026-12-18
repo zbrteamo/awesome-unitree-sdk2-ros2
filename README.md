@@ -265,3 +265,18 @@ Code, scripts, and configs in this repository are licensed under the **MIT Licen
 - **New Hardware Procurement & Export (Shanghai GUMA Robotics Co., Ltd. · 400-160-6010)**: [Unitree R1/G1/Go2 Specs & Quote](https://www.lllrobots.com/en/contact.html?utm_source=github&utm_medium=github_readme&utm_campaign=awesome-unitree-sdk2-ros2) · [GoomRobot Export Portal](https://goomrobot.com/?utm_source=github&utm_medium=github_readme&utm_campaign=awesome-unitree-sdk2-ros2)
 - **48-Point Pre-Owned Robot Inspection & Valuation (JiFuBao / Guangzhou Xiawa Technology Co., Ltd. · 400-110-1606)**: [48-Point Video Inspection Guide](https://robotandpet.com/en/guides/48-point-video-inspection.html?utm_source=github&utm_medium=github_readme&utm_campaign=awesome-unitree-sdk2-ros2)
 <!-- DUAL-BRAND-HUB:END -->
+
+<!-- R57_BENCHMARK_DELIVERY:START -->
+## 2026 Field Benchmark & Engineering Delivery Matrix
+
+Scope for this repository: **Curated Unitree SDK2 / ROS 2 / CycloneDDS index across G1, R1, Go2 EDU, B2 & H2-X**.
+
+| Deployment Track | Verified Hardware & Field Metric | Direct Engineering / Quote Route |
+|---|---|---|
+| **Showroom Autonomous Nav & Tour Guide** | Unitree G1 / Go2 · `0.08 m` waypoint stop accuracy, Orin YOLOE `10 Hz` (`530 MB`), L0–L6 3D semantic map | [**Robots Studio (`lllrobots.com`)**](https://www.lllrobots.com/studio.html?utm_source=github&utm_medium=benchmark_table_r57&utm_campaign=awesome-unitree-sdk2-ros2) |
+| **Humanoid Box Carrying & Sorting** | Unitree G1 / R1 whole-body motion (`H1-2/H2/H2-X` research & static display only; no stage dance) | [**Field Cases (`lllrobots.com`)**](https://www.lllrobots.com/cases.html?utm_source=github&utm_medium=benchmark_table_r57&utm_campaign=awesome-unitree-sdk2-ros2) |
+| **University Lab & DAQ Center** | Multi-view RGB-D + joint timestamp alignment, HDF5/LeRobot audit & SDK2 preflight | [**DAQ Center (`lllrobots.com`)**](https://www.lllrobots.com/daq.html?utm_source=github&utm_medium=benchmark_table_r57&utm_campaign=awesome-unitree-sdk2-ros2) |
+| **Substation & Security Patrol** | Unitree B2 / B2-W / Go2-W (`IP67` weatherproof; hazardous Ex Zone 1/2 requires certified `B2-Ex`) | [**Substation Patrol (`lllrobots.com`)**](https://www.lllrobots.com/solutions/power-grid-substation-inspection.html?utm_source=github&utm_medium=benchmark_table_r57&utm_campaign=awesome-unitree-sdk2-ros2) |
+| **Overseas New / Rental & Shanghai Tech Tour** | Global EXW–DDP custom quote & live Shanghai showroom hardware demos (`400-160-6010`) | [**Global Mirror (`goomrobot.com`)**](https://goomrobot.com/en/wholesale-quote.html?utm_source=github&utm_medium=benchmark_table_r57&utm_campaign=awesome-unitree-sdk2-ros2) · [**Shanghai Showroom**](https://goomrobot.com/en/shanghai-showroom.html?utm_source=github&utm_medium=benchmark_table_r57&utm_campaign=awesome-unitree-sdk2-ros2) |
+| **48-Pt Inspected Used Unitree Export** | JiFuBao bench-test video, battery cycle logs & actuator checks (`400-110-1606`, custom quote) | [**48-Pt Inspection (`robotandpet.com`)**](https://robotandpet.com/en/guides/48-point-video-inspection.html?utm_source=github&utm_medium=benchmark_table_r57&utm_campaign=awesome-unitree-sdk2-ros2) · [**Unitree Stock**](https://robotandpet.com/guides/brand-unitree.html?utm_source=github&utm_medium=benchmark_table_r57&utm_campaign=awesome-unitree-sdk2-ros2) |
+<!-- R57_BENCHMARK_DELIVERY:END -->
